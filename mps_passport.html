@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO META -->
+<title>MPX Passport | Compliance & Distribution Platform for 15a-6 Clients | MPS</title>
+<meta name="description" content="MPX Passport is the institutional-grade compliance and distribution portal for Marco Polo Securities clients. Automate 15a-6 workflows, track activity in real time, and manage cross-border distribution — all in one platform. Operational in 1–3 weeks.">
+<meta name="keywords" content="MPX Passport platform, 15a-6 compliance platform, cross-border distribution portal, broker-dealer compliance technology, RegTech platform, institutional compliance dashboard, MPS Passport login">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.mpsecurities.com/passport/">
+<meta property="og:title" content="MPX Passport | Your Platform for Cross-Border Distribution">
+<meta property="og:description" content="Purpose-built compliance and distribution portal for MPS clients. Real-time 15a-6 dashboards, investor analytics, and distribution tools for US and European markets.">
+<meta property="og:url" content="https://www.mpsecurities.com/passport/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MPX Passport",
+  "url": "https://portal.mpsecurities.com/user/landing",
+  "applicationCategory": "FinanceApplication",
+  "description": "Institutional-grade compliance and distribution portal for Marco Polo Securities clients. Automates SEC Rule 15a-6 workflows, provides real-time compliance dashboards, and enables cross-border distribution management.",
+  "provider": {
+    "@type": "FinancialService",
+    "name": "Marco Polo Securities Inc.",
+    "url": "https://www.mpsecurities.com"
+  },
+  "offers": {
+    "@type": "Offer",
+    "availability": "https://schema.org/InStock"
+  }
+}
+</script>
+
+<style>
+  :root {
+    --navy:       #0B1F3A;
+    --navy-mid:   #122848;
+    --navy-light: #1A3560;
+    --gold:       #C9A84C;
+    --gold-light: #E2C06B;
+    --gold-pale:  #F5EDD5;
+    --white:      #FFFFFF;
+    --off-white:  #F7F8FA;
+    --gray-100:   #EEF0F3;
+    --gray-400:   #8A93A2;
+    --gray-600:   #4A5568;
+    --text:       #1A202C;
+    --green:      #22C55E;
+    --font:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --radius:     6px;
+    --shadow-sm:  0 2px 8px rgba(11,31,58,0.08);
+    --shadow-md:  0 6px 24px rgba(11,31,58,0.14);
+    --shadow-lg:  0 16px 48px rgba(11,31,58,0.18);
+    --t:          0.22s ease;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:var(--font); color:var(--text); background:var(--white); line-height:1.6; }
+  a { text-decoration:none; color:inherit; }
+  .container { max-width:1200px; margin:0 auto; padding:0 32px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; display:block; }
+  .btn-gold { display:inline-flex; align-items:center; gap:8px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.85rem; letter-spacing:0.04em; padding:11px 24px; border-radius:var(--radius); border:none; cursor:pointer; transition:background var(--t), transform var(--t); }
+  .btn-gold:hover { background:var(--gold-light); transform:translateY(-1px); }
+  .btn-white { display:inline-flex; align-items:center; gap:8px; background:var(--white); color:var(--navy); font-weight:700; font-size:0.85rem; padding:11px 24px; border-radius:var(--radius); border:none; cursor:pointer; transition:background var(--t); }
+  .btn-white:hover { background:var(--off-white); }
+  .btn-outline { display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--white); font-weight:600; font-size:0.85rem; padding:10px 22px; border-radius:var(--radius); border:1.5px solid rgba(255,255,255,0.3); cursor:pointer; transition:border-color var(--t), background var(--t); }
+  .btn-outline:hover { border-color:var(--gold); background:rgba(201,168,76,0.08); }
+  .btn-outline-dark { display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--navy); font-weight:600; font-size:0.85rem; padding:10px 22px; border-radius:var(--radius); border:1.5px solid var(--gray-100); cursor:pointer; transition:border-color var(--t), color var(--t); }
+  .btn-outline-dark:hover { border-color:var(--gold); color:var(--gold); }
+
+  /* ── TOP BAR ── */
+  .topbar { background:var(--navy); border-bottom:1px solid rgba(201,168,76,0.2); padding:7px 0; font-size:0.75rem; color:rgba(255,255,255,0.55); }
+  .topbar .container { display:flex; justify-content:space-between; align-items:center; }
+  .topbar a { color:rgba(255,255,255,0.55); transition:color var(--t); }
+  .topbar a:hover { color:var(--gold); }
+  .reg-badges { display:flex; gap:8px; }
+  .reg-badge { border:1px solid rgba(201,168,76,0.3); border-radius:3px; padding:2px 7px; font-size:0.65rem; font-weight:700; letter-spacing:0.08em; color:var(--gold); opacity:0.8; }
+
+  /* ── NAV ── */
+  .nav { background:var(--navy-mid); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:100; box-shadow:0 2px 20px rgba(0,0,0,0.25); }
+  .nav .container { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .nav-logo .logo-main { font-size:1.2rem; font-weight:800; color:var(--white); }
+  .nav-logo .logo-sub { font-size:0.6rem; font-weight:500; color:var(--gold); letter-spacing:0.12em; text-transform:uppercase; }
+  .nav-links { display:flex; align-items:center; gap:4px; }
+  .nav-links a { color:rgba(255,255,255,0.7); font-size:0.82rem; font-weight:500; padding:8px 14px; border-radius:4px; transition:color var(--t), background var(--t); }
+  .nav-links a:hover { color:var(--white); background:rgba(255,255,255,0.06); }
+  .nav-links a.active { color:var(--gold); }
+  .passport-btn { display:inline-flex; align-items:center; gap:7px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.78rem; letter-spacing:0.05em; padding:9px 18px; border-radius:var(--radius); border:none; cursor:pointer; transition:background var(--t); }
+  .passport-btn:hover { background:var(--gold-light); }
+
+  /* ── BREADCRUMB ── */
+  .breadcrumb { background:var(--off-white); border-bottom:1px solid var(--gray-100); padding:10px 0; }
+  .breadcrumb .container { display:flex; align-items:center; gap:6px; font-size:0.75rem; color:var(--gray-400); }
+  .breadcrumb a { color:var(--gray-400); transition:color var(--t); }
+  .breadcrumb a:hover { color:var(--gold); }
+  .breadcrumb .current { color:var(--navy); font-weight:600; }
+
+  /* ── HERO ── */
+  .hero { background:linear-gradient(150deg, var(--navy) 0%, var(--navy-light) 60%, #1E4080 100%); padding:80px 0 0; position:relative; overflow:hidden; }
+  .hero::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px); background-size:60px 60px; }
+  .hero-inner { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:end; position:relative; }
+  .hero-text { padding-bottom:64px; }
+  .hero-eyebrow { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
+  .hero-eyebrow-line { width:28px; height:2px; background:var(--gold); }
+  .hero-eyebrow span { font-size:0.7rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); }
+  .hero-product-badge { display:inline-flex; align-items:center; gap:8px; background:rgba(201,168,76,0.12); border:1px solid rgba(201,168,76,0.3); border-radius:20px; padding:5px 14px; margin-bottom:18px; }
+  .hero-product-badge span { font-size:0.72rem; font-weight:700; color:var(--gold); letter-spacing:0.06em; }
+  .hero-product-badge .dot { width:6px; height:6px; border-radius:50%; background:var(--green); box-shadow:0 0 6px rgba(34,197,94,0.6); }
+  .hero h1 { font-size:clamp(1.8rem,3.5vw,2.8rem); font-weight:800; color:var(--white); line-height:1.2; margin-bottom:16px; }
+  .hero h1 em { font-style:normal; color:var(--gold); }
+  .hero p { color:rgba(255,255,255,0.65); font-size:1rem; line-height:1.8; margin-bottom:28px; max-width:520px; }
+  .hero-ctas { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:36px; }
+  .hero-proof { display:flex; gap:24px; flex-wrap:wrap; }
+  .proof-item { display:flex; align-items:center; gap:7px; font-size:0.78rem; color:rgba(255,255,255,0.5); }
+  .proof-item .check { color:var(--gold); }
+
+  /* Dashboard mockup */
+  .hero-dashboard { align-self:flex-end; }
+  .dashboard-frame {
+    background:rgba(255,255,255,0.04); border:1px solid rgba(201,168,76,0.2);
+    border-bottom:none; border-radius:12px 12px 0 0; padding:20px 20px 0;
+    position:relative;
+  }
+  .dashboard-chrome { display:flex; align-items:center; gap:8px; margin-bottom:16px; }
+  .chrome-dots { display:flex; gap:5px; }
+  .chrome-dot { width:8px; height:8px; border-radius:50%; }
+  .chrome-dot.red { background:#FF5F56; }
+  .chrome-dot.yellow { background:#FFBD2E; }
+  .chrome-dot.green { background:#27C93F; }
+  .chrome-bar { flex:1; height:20px; background:rgba(255,255,255,0.06); border-radius:4px; margin-left:8px; display:flex; align-items:center; padding:0 10px; }
+  .chrome-bar span { font-size:0.6rem; color:rgba(255,255,255,0.25); }
+  .dash-header { display:flex; justify-content:space-between; align-items:center; margin-bottom:14px; padding-bottom:12px; border-bottom:1px solid rgba(255,255,255,0.07); }
+  .dash-title { font-size:0.78rem; font-weight:700; color:var(--white); }
+  .dash-meta { font-size:0.62rem; color:rgba(255,255,255,0.3); }
+  .dash-metrics { display:grid; grid-template-columns:repeat(4,1fr); gap:8px; margin-bottom:14px; }
+  .dash-metric { background:rgba(255,255,255,0.04); border:1px solid rgba(255,255,255,0.06); border-radius:6px; padding:10px 12px; }
+  .dash-metric-num { font-size:1.1rem; font-weight:800; color:var(--gold); line-height:1; }
+  .dash-metric-label { font-size:0.58rem; color:rgba(255,255,255,0.35); margin-top:2px; }
+  .dash-section { margin-bottom:12px; }
+  .dash-section-title { font-size:0.6rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:rgba(255,255,255,0.3); margin-bottom:8px; }
+  .dash-bars { display:flex; flex-direction:column; gap:6px; }
+  .dash-bar-row { display:flex; align-items:center; gap:8px; }
+  .dash-bar-label { font-size:0.62rem; color:rgba(255,255,255,0.45); width:72px; flex-shrink:0; }
+  .dash-bar-track { flex:1; height:4px; background:rgba(255,255,255,0.07); border-radius:2px; overflow:hidden; }
+  .dash-bar-fill { height:100%; border-radius:2px; background:linear-gradient(90deg, var(--gold), var(--gold-light)); }
+  .dash-pct { font-size:0.62rem; color:var(--gold); font-weight:700; width:26px; text-align:right; }
+  .dash-compliance { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; }
+  .dash-comp-item { background:rgba(34,197,94,0.08); border:1px solid rgba(34,197,94,0.2); border-radius:5px; padding:8px 10px; }
+  .dash-comp-label { font-size:0.58rem; color:rgba(255,255,255,0.35); margin-bottom:3px; }
+  .dash-comp-status { font-size:0.68rem; font-weight:700; color:#4ADE80; }
+  .hero-underline { height:3px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
+
+  /* ── STATS ── */
+  .stats-band { background:var(--navy); padding:28px 0; border-bottom:1px solid rgba(201,168,76,0.15); }
+  .stats-band .container { display:grid; grid-template-columns:repeat(5,1fr); }
+  .stat-item { text-align:center; padding:0 16px; }
+  .stat-item + .stat-item { border-left:1px solid rgba(255,255,255,0.08); }
+  .stat-num { font-size:1.8rem; font-weight:800; color:var(--gold); line-height:1; }
+  .stat-label { font-size:0.7rem; color:rgba(255,255,255,0.45); margin-top:3px; }
+
+  /* ── FEATURE TABS ── */
+  .features-section { padding:96px 0; background:var(--white); }
+  .features-header { text-align:center; margin-bottom:52px; }
+  .features-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .features-header p { color:var(--gray-600); max-width:520px; margin:0 auto; font-size:0.97rem; }
+  .tab-nav { display:flex; gap:0; border-bottom:2px solid var(--gray-100); margin-bottom:48px; overflow-x:auto; }
+  .tab-btn { padding:12px 22px; font-size:0.82rem; font-weight:600; color:var(--gray-400); cursor:pointer; border:none; background:none; border-bottom:2px solid transparent; margin-bottom:-2px; transition:color var(--t), border-color var(--t); white-space:nowrap; }
+  .tab-btn:hover { color:var(--navy); }
+  .tab-btn.active { color:var(--navy); border-bottom-color:var(--gold); }
+  .tab-panel { display:none; }
+  .tab-panel.active { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; }
+  .tab-text h3 { font-size:1.5rem; font-weight:800; color:var(--navy); margin-bottom:14px; line-height:1.3; }
+  .tab-text p { color:var(--gray-600); font-size:0.97rem; line-height:1.8; margin-bottom:20px; }
+  .feat-list { display:flex; flex-direction:column; gap:12px; margin-bottom:28px; }
+  .feat-item { display:flex; gap:10px; align-items:flex-start; }
+  .feat-check { color:var(--gold); flex-shrink:0; margin-top:3px; font-size:0.9rem; }
+  .feat-item p { font-size:0.85rem; color:var(--gray-600); line-height:1.55; margin:0; }
+  .feat-item strong { color:var(--navy); }
+  .tab-visual { }
+  .visual-panel { background:linear-gradient(150deg, var(--navy) 0%, var(--navy-light) 100%); border-radius:12px; padding:28px; box-shadow:var(--shadow-lg); position:relative; overflow:hidden; }
+  .visual-panel::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px); background-size:28px 28px; }
+  .vp-inner { position:relative; }
+  .vp-title { font-size:0.7rem; font-weight:700; letter-spacing:0.1em; text-transform:uppercase; color:var(--gold); margin-bottom:16px; }
+  .vp-row { display:flex; align-items:center; gap:12px; padding:10px 0; border-bottom:1px solid rgba(255,255,255,0.06); }
+  .vp-row:last-child { border-bottom:none; }
+  .vp-icon { width:32px; height:32px; border-radius:7px; background:rgba(201,168,76,0.12); display:flex; align-items:center; justify-content:center; font-size:0.9rem; flex-shrink:0; }
+  .vp-content { flex:1; }
+  .vp-content h5 { font-size:0.78rem; font-weight:700; color:var(--white); margin-bottom:1px; }
+  .vp-content p { font-size:0.68rem; color:rgba(255,255,255,0.4); margin:0; }
+  .vp-status { font-size:0.62rem; font-weight:700; padding:2px 8px; border-radius:10px; flex-shrink:0; }
+  .vp-status.ok { background:rgba(34,197,94,0.15); color:#4ADE80; }
+  .vp-status.live { background:rgba(201,168,76,0.15); color:var(--gold); }
+  .vp-status.active { background:rgba(96,165,250,0.15); color:#93C5FD; }
+
+  /* ── ROLE DASHBOARDS ── */
+  .roles-section { padding:96px 0; background:var(--off-white); }
+  .roles-header { text-align:center; margin-bottom:52px; }
+  .roles-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .roles-header p { color:var(--gray-600); max-width:520px; margin:0 auto; font-size:0.97rem; }
+  .roles-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .role-card { background:var(--white); border:1px solid var(--gray-100); border-radius:12px; padding:32px 28px; transition:border-color var(--t), box-shadow var(--t), transform var(--t); position:relative; overflow:hidden; }
+  .role-card::after { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--gold); transform:scaleX(0); transform-origin:left; transition:transform var(--t); }
+  .role-card:hover { border-color:rgba(201,168,76,0.3); box-shadow:var(--shadow-md); transform:translateY(-4px); }
+  .role-card:hover::after { transform:scaleX(1); }
+  .role-icon { font-size:2rem; margin-bottom:14px; }
+  .role-card h3 { font-size:1.05rem; font-weight:800; color:var(--navy); margin-bottom:6px; }
+  .role-subtitle { font-size:0.72rem; font-weight:600; color:var(--gold); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:14px; }
+  .role-card p { font-size:0.85rem; color:var(--gray-600); line-height:1.65; margin-bottom:18px; }
+  .role-features { display:flex; flex-direction:column; gap:7px; }
+  .role-feat { font-size:0.78rem; color:var(--gray-600); display:flex; gap:8px; align-items:flex-start; }
+  .role-feat .bullet { color:var(--gold); flex-shrink:0; }
+
+  /* ── HOW IT WORKS ── */
+  .how-section { padding:96px 0; background:var(--white); }
+  .how-header { text-align:center; margin-bottom:56px; }
+  .how-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .how-header p { color:var(--gray-600); max-width:520px; margin:0 auto; font-size:0.97rem; }
+  .how-steps { display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; }
+  .how-steps::before { content:''; position:absolute; top:28px; left:12.5%; right:12.5%; height:2px; background:linear-gradient(90deg, var(--gold), rgba(201,168,76,0.2)); }
+  .how-step { text-align:center; padding:0 16px; position:relative; }
+  .how-num { width:56px; height:56px; border-radius:50%; background:var(--navy); border:3px solid var(--gold); color:var(--gold); font-size:1rem; font-weight:800; display:flex; align-items:center; justify-content:center; margin:0 auto 18px; position:relative; z-index:1; }
+  .how-step h4 { font-size:0.9rem; font-weight:700; color:var(--navy); margin-bottom:8px; }
+  .how-step p { font-size:0.78rem; color:var(--gray-600); line-height:1.55; }
+  .how-timeline { text-align:center; margin-top:44px; }
+  .how-timeline-badge { display:inline-flex; align-items:center; gap:10px; background:var(--gold-pale); border:1px solid rgba(201,168,76,0.3); border-radius:20px; padding:10px 24px; }
+  .how-timeline-badge span { font-size:0.85rem; font-weight:700; color:var(--navy); }
+  .how-timeline-badge em { font-style:normal; color:var(--gold); }
+
+  /* ── INTEGRATION ── */
+  .integration-section { padding:80px 0; background:var(--off-white); }
+  .integration-inner { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; }
+  .integration-text h2 { font-size:1.9rem; font-weight:800; color:var(--navy); line-height:1.25; margin-bottom:14px; }
+  .integration-text p { color:var(--gray-600); font-size:0.95rem; line-height:1.8; margin-bottom:20px; }
+  .integration-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; }
+  .int-card { background:var(--white); border:1px solid var(--gray-100); border-radius:8px; padding:16px; text-align:center; transition:border-color var(--t); }
+  .int-card:hover { border-color:var(--gold); }
+  .int-icon { font-size:1.4rem; margin-bottom:6px; }
+  .int-label { font-size:0.72rem; font-weight:600; color:var(--navy); }
+  .int-sub { font-size:0.65rem; color:var(--gray-400); margin-top:2px; }
+
+  /* ── COMPLIANCE CALLOUT ── */
+  .compliance-section { padding:80px 0; background:linear-gradient(150deg, var(--navy) 0%, var(--navy-light) 100%); position:relative; overflow:hidden; }
+  .compliance-section::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px); background-size:48px 48px; }
+  .compliance-inner { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; position:relative; }
+  .compliance-text h2 { font-size:1.9rem; font-weight:800; color:var(--white); line-height:1.25; margin-bottom:14px; }
+  .compliance-text p { color:rgba(255,255,255,0.65); font-size:0.95rem; line-height:1.8; margin-bottom:24px; }
+  .compliance-items { display:flex; flex-direction:column; gap:12px; }
+  .comp-item { display:flex; gap:12px; align-items:flex-start; }
+  .comp-icon { width:34px; height:34px; border-radius:7px; background:rgba(201,168,76,0.15); display:flex; align-items:center; justify-content:center; font-size:0.9rem; flex-shrink:0; }
+  .comp-text h5 { font-size:0.85rem; font-weight:700; color:var(--white); margin-bottom:2px; }
+  .comp-text p { font-size:0.78rem; color:rgba(255,255,255,0.5); margin:0; line-height:1.5; }
+  .compliance-ctas { display:flex; gap:12px; flex-wrap:wrap; margin-top:28px; }
+
+  /* ── CTA BAND ── */
+  .cta-band { background:var(--navy); padding:72px 0; border-top:3px solid var(--gold); }
+  .cta-inner { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .cta-text h2 { font-size:2rem; font-weight:800; color:var(--white); margin-bottom:12px; }
+  .cta-text p { color:rgba(255,255,255,0.6); font-size:1rem; line-height:1.7; }
+  .cta-actions { display:flex; flex-direction:column; gap:14px; align-items:flex-start; }
+  .cta-login-card { background:rgba(255,255,255,0.05); border:1px solid rgba(201,168,76,0.3); border-radius:10px; padding:22px 24px; width:100%; }
+  .cta-login-card p { font-size:0.78rem; color:rgba(255,255,255,0.5); margin-bottom:12px; }
+  .cta-login-card a { display:flex; align-items:center; justify-content:center; gap:8px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.9rem; padding:12px 20px; border-radius:var(--radius); transition:background var(--t); }
+  .cta-login-card a:hover { background:var(--gold-light); }
+  .cta-demo { display:flex; gap:12px; }
+
+  /* ── FOOTER ── */
+  footer { background:#071628; padding:56px 0 28px; border-top:1px solid rgba(255,255,255,0.05); }
+  .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:48px; margin-bottom:40px; }
+  .footer-brand p { color:rgba(255,255,255,0.4); font-size:0.78rem; line-height:1.6; margin:14px 0; max-width:280px; }
+  .footer-reg { display:flex; gap:8px; flex-wrap:wrap; }
+  .footer-col h5 { font-size:0.68rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
+  .footer-col a { display:block; color:rgba(255,255,255,0.4); font-size:0.78rem; margin-bottom:9px; transition:color var(--t); }
+  .footer-col a:hover { color:rgba(255,255,255,0.8); }
+  .footer-bottom { padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+  .footer-bottom p { font-size:0.7rem; color:rgba(255,255,255,0.22); }
+  .finra-link { color:var(--gold) !important; font-weight:600; }
+  .compliance-banner { background:#050F1E; padding:12px 0; border-top:1px solid rgba(255,255,255,0.04); }
+  .compliance-banner p { font-size:0.67rem; color:rgba(255,255,255,0.2); text-align:center; line-height:1.6; }
+
+  /* ═══ RESPONSIVE ═══ */
+  @media (max-width:900px) {
+    .nav-links{display:none;}
+    .hamburger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px;margin-left:auto;margin-right:12px;}
+    .hamburger span{display:block;width:22px;height:2px;background:rgba(255,255,255,0.75);border-radius:2px;}
+    .mobile-nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy-mid);padding:12px 0;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,0.3);}
+    .mobile-nav.open{display:block;}
+    .mobile-nav a{display:block;color:rgba(255,255,255,0.75);font-size:0.9rem;padding:12px 24px;border-bottom:1px solid rgba(255,255,255,0.04);}
+    .mobile-nav a.active{color:var(--gold);}
+    .nav .container{position:relative;}
+    .hero-inner{grid-template-columns:1fr;}
+    .hero-dashboard{display:none;}
+    .stats-band .container{grid-template-columns:repeat(3,1fr);}
+    .tab-panel.active{grid-template-columns:1fr;}
+    .tab-visual{display:none;}
+    .roles-grid{grid-template-columns:1fr 1fr;}
+    .how-steps{grid-template-columns:1fr 1fr;gap:24px;}
+    .how-steps::before{display:none;}
+    .integration-inner{grid-template-columns:1fr;gap:40px;}
+    .compliance-inner{grid-template-columns:1fr;gap:40px;}
+    .cta-inner{grid-template-columns:1fr;gap:40px;}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
+    .footer-grid>div:first-child{grid-column:1/-1;}
+  }
+  @media (max-width:640px) {
+    .container{padding:0 18px;}
+    .topbar{display:none;}
+    .hero{padding:60px 0 56px;}
+    .hero h1{font-size:1.8rem;}
+    .hero p{font-size:0.95rem;margin-bottom:22px;}
+    .hero-ctas{flex-direction:column;align-items:flex-start;}
+    .hero-proof{gap:14px;}
+    .stats-band .container{grid-template-columns:1fr 1fr;}
+    .stat-item+.stat-item+.stat-item{border-left:none;}
+    .tab-nav{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+    .tab-btn{white-space:nowrap;font-size:0.78rem;padding:10px 14px;}
+    .roles-grid{grid-template-columns:1fr;}
+    .how-steps{grid-template-columns:1fr;}
+    .integration-grid{grid-template-columns:repeat(2,1fr);}
+    .cta-demo{flex-direction:column;}
+    .footer-grid{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;gap:6px;}
+    .passport-btn{font-size:0.72rem;padding:8px 14px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div style="display:flex;gap:20px;align-items:center">
+      <div class="reg-badges"><span class="reg-badge">FINRA</span><span class="reg-badge">SEC</span><span class="reg-badge">NFA</span></div>
+      <span>Member <a href="https://brokercheck.finra.org/firm/summary/46561" target="_blank">FINRA/SIPC</a></span>
+    </div>
+    <div style="display:flex;gap:20px;align-items:center">
+      <a href="tel:+13477456448">+1 347 745 6448</a>
+      <span>|</span>
+      <a href="mailto:clientservices@mpsecurities.com">clientservices@mpsecurities.com</a>
+      <span>|</span>
+      <a href="https://mpxchange.com" target="_blank">MPX Platform →</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">
+      <div class="logo-main">Marco Polo Securities</div>
+      <div class="logo-sub">Regulated Arm of Marco Polo Exchange</div>
+    </a>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About MPS</a>
+      <a href="#">Services</a>
+      <a href="#" class="active">MPX Passport</a>
+      <a href="#">15a-6 Hub</a>
+      <a href="#">Blog & News</a>
+      <a href="#">Contact</a>
+    </div>
+    <a class="passport-btn" href="https://portal.mpsecurities.com/user/landing" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+      Passport Login
+    </a>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <div class="container">
+    <a href="/">Home</a><span>›</span><span class="current">MPX Passport</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <div class="hero-eyebrow"><div class="hero-eyebrow-line"></div><span>MPX Passport</span></div>
+        <div class="hero-product-badge">
+          <div class="dot"></div>
+          <span>Platform Live · AWS Hosted · SOC 2 Aligned</span>
+        </div>
+        <h1>Compliance &amp; Distribution.<br><em>One Intelligent Platform.</em></h1>
+        <p>MPX Passport is the institutional-grade portal through which MPS clients manage their entire cross-border market presence — from automated 15a-6 compliance workflows to real-time client analytics and active distribution management.</p>
+        <div class="hero-ctas">
+          <a class="passport-btn" href="https://portal.mpsecurities.com/user/landing" target="_blank">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Client Login
+          </a>
+          <a class="btn-outline" href="#">Request a Demo</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item"><span class="check">◆</span>200+ Active Clients</div>
+          <div class="proof-item"><span class="check">◆</span>US & European Markets</div>
+          <div class="proof-item"><span class="check">◆</span>Operational in 1–3 Weeks</div>
+          <div class="proof-item"><span class="check">◆</span>AWS Hosted & Secure</div>
+        </div>
+      </div>
+
+      <!-- DASHBOARD MOCKUP -->
+      <div class="hero-dashboard">
+        <div class="dashboard-frame">
+          <div class="dashboard-chrome">
+            <div class="chrome-dots">
+              <div class="chrome-dot red"></div>
+              <div class="chrome-dot yellow"></div>
+              <div class="chrome-dot green"></div>
+            </div>
+            <div class="chrome-bar"><span>portal.mpsecurities.com</span></div>
+          </div>
+          <div class="dash-header">
+            <span class="dash-title">Passport — Portfolio Overview</span>
+            <span class="dash-meta">Q2 2025 · Live</span>
+          </div>
+          <div class="dash-metrics">
+            <div class="dash-metric"><div class="dash-metric-num">$2.4B</div><div class="dash-metric-label">AUM Distributed</div></div>
+            <div class="dash-metric"><div class="dash-metric-num">147</div><div class="dash-metric-label">US Investors</div></div>
+            <div class="dash-metric"><div class="dash-metric-num">38</div><div class="dash-metric-label">Markets</div></div>
+            <div class="dash-metric"><div class="dash-metric-num">100%</div><div class="dash-metric-label">Compliance</div></div>
+          </div>
+          <div class="dash-section">
+            <div class="dash-section-title">Distribution by Asset Class</div>
+            <div class="dash-bars">
+              <div class="dash-bar-row"><span class="dash-bar-label">Equities</span><div class="dash-bar-track"><div class="dash-bar-fill" style="width:42%"></div></div><span class="dash-pct">42%</span></div>
+              <div class="dash-bar-row"><span class="dash-bar-label">Fixed Income</span><div class="dash-bar-track"><div class="dash-bar-fill" style="width:28%"></div></div><span class="dash-pct">28%</span></div>
+              <div class="dash-bar-row"><span class="dash-bar-label">Funds & Alts</span><div class="dash-bar-track"><div class="dash-bar-fill" style="width:18%"></div></div><span class="dash-pct">18%</span></div>
+              <div class="dash-bar-row"><span class="dash-bar-label">Research</span><div class="dash-bar-track"><div class="dash-bar-fill" style="width:12%"></div></div><span class="dash-pct">12%</span></div>
+            </div>
+          </div>
+          <div class="dash-section">
+            <div class="dash-section-title">Compliance Status</div>
+            <div class="dash-compliance">
+              <div class="dash-comp-item"><div class="dash-comp-label">15a-6 Filings</div><div class="dash-comp-status">✓ Current</div></div>
+              <div class="dash-comp-item"><div class="dash-comp-label">Investor QA</div><div class="dash-comp-status">✓ Verified</div></div>
+              <div class="dash-comp-item"><div class="dash-comp-label">Disclosures</div><div class="dash-comp-status">✓ Delivered</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-underline"></div>
+</section>
+
+<!-- STATS -->
+<div class="stats-band">
+  <div class="container">
+    <div class="stat-item"><div class="stat-num">200+</div><div class="stat-label">Active Clients</div></div>
+    <div class="stat-item"><div class="stat-num">50+</div><div class="stat-label">Countries</div></div>
+    <div class="stat-item"><div class="stat-num">1–3</div><div class="stat-label">Week Onboarding</div></div>
+    <div class="stat-item"><div class="stat-num">US+EU</div><div class="stat-label">Market Access</div></div>
+    <div class="stat-item"><div class="stat-num">100%</div><div class="stat-label">Compliance Rate</div></div>
+  </div>
+</div>
+
+<!-- FEATURES TABS -->
+<section class="features-section">
+  <div class="container">
+    <div class="features-header">
+      <span class="section-label">Platform Capabilities</span>
+      <h2>Everything in One Place</h2>
+      <p>Passport consolidates compliance, analytics, and distribution into a single institutional portal — eliminating the patchwork of spreadsheets and manual processes.</p>
+    </div>
+
+    <div class="tab-nav">
+      <button class="tab-btn active" onclick="showTab('compliance', this)">Compliance Automation</button>
+      <button class="tab-btn" onclick="showTab('analytics', this)">Client Analytics</button>
+      <button class="tab-btn" onclick="showTab('distribution', this)">Distribution Management</button>
+      <button class="tab-btn" onclick="showTab('reporting', this)">Reporting & Records</button>
+    </div>
+
+    <!-- COMPLIANCE TAB -->
+    <div class="tab-panel active" id="tab-compliance">
+      <div class="tab-text">
+        <h3>15a-6 Compliance. Automated End to End.</h3>
+        <p>Passport automates the full suite of SEC Rule 15a-6 compliance obligations — turning a complex regulatory workflow into a streamlined, technology-managed process that runs in the background while you focus on your business.</p>
+        <div class="feat-list">
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Investor qualification engine</strong> — Automatic MUSI/USI verification against eligibility criteria, with records maintained in perpetuity.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Disclosure delivery</strong> — Required 15a-6 disclosures generated, delivered, and logged for every interaction automatically.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Communication monitoring</strong> — All client-facing communications logged, archived, and flagged for compliance review where required.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Regulatory filing support</strong> — FINRA reporting obligations managed and tracked through the compliance dashboard.</p></div>
+        </div>
+        <a class="btn-gold" href="#">Explore Compliance Features</a>
+      </div>
+      <div class="tab-visual">
+        <div class="visual-panel">
+          <div class="vp-inner">
+            <div class="vp-title">Compliance Workflow Status</div>
+            <div class="vp-row"><div class="vp-icon">✅</div><div class="vp-content"><h5>MUSI/USI Qualification</h5><p>147 investors verified</p></div><div class="vp-status ok">Active</div></div>
+            <div class="vp-row"><div class="vp-icon">📋</div><div class="vp-content"><h5>Disclosure Delivery</h5><p>All current — last run 2h ago</p></div><div class="vp-status ok">Current</div></div>
+            <div class="vp-row"><div class="vp-icon">📡</div><div class="vp-content"><h5>Communication Logs</h5><p>38 interactions archived this week</p></div><div class="vp-status live">Live</div></div>
+            <div class="vp-row"><div class="vp-icon">📊</div><div class="vp-content"><h5>FINRA Reporting</h5><p>Q2 filing submitted</p></div><div class="vp-status ok">Filed</div></div>
+            <div class="vp-row"><div class="vp-icon">🔒</div><div class="vp-content"><h5>Books & Records</h5><p>3-year retention active</p></div><div class="vp-status ok">Compliant</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ANALYTICS TAB -->
+    <div class="tab-panel" id="tab-analytics">
+      <div class="tab-text">
+        <h3>Real-Time Intelligence on Every Relationship.</h3>
+        <p>Know exactly where your business stands at all times. Passport's analytics engine gives you granular visibility into your US and European market activity — by investor, market, product, and revenue stream.</p>
+        <div class="feat-list">
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Revenue attribution</strong> — Track revenue composition across markets, clients, and asset classes in real time.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Investor engagement tracking</strong> — Monitor US and European buyer activity, product interest, and meeting history in one view.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Pipeline analytics</strong> — Track prospects from first contact through qualification to active relationship.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Market benchmarking</strong> — See how your distribution compares across sectors, geographies, and investor types.</p></div>
+        </div>
+        <a class="btn-gold" href="#">Explore Analytics</a>
+      </div>
+      <div class="tab-visual">
+        <div class="visual-panel">
+          <div class="vp-inner">
+            <div class="vp-title">Activity Dashboard — This Month</div>
+            <div class="vp-row"><div class="vp-icon">💰</div><div class="vp-content"><h5>Revenue YTD</h5><p>+18% vs prior year</p></div><div class="vp-status live">$2.4M</div></div>
+            <div class="vp-row"><div class="vp-icon">🤝</div><div class="vp-content"><h5>Active Investors</h5><p>US & European combined</p></div><div class="vp-status live">147</div></div>
+            <div class="vp-row"><div class="vp-icon">📬</div><div class="vp-content"><h5>New Introductions</h5><p>This quarter via MPX Bridge</p></div><div class="vp-status active">12</div></div>
+            <div class="vp-row"><div class="vp-icon">📈</div><div class="vp-content"><h5>Top Product</h5><p>EM Equity Fund — $340M</p></div><div class="vp-status live">Active</div></div>
+            <div class="vp-row"><div class="vp-icon">🌍</div><div class="vp-content"><h5>Top Market</h5><p>Northeast US · 38% of revenue</p></div><div class="vp-status active">US</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- DISTRIBUTION TAB -->
+    <div class="tab-panel" id="tab-distribution">
+      <div class="tab-text">
+        <h3>From Compliance to Active Distribution.</h3>
+        <p>Passport isn't just a compliance portal — it's the operational hub for your entire US and European distribution effort. Manage product listings, track investor engagement, and execute distribution through MPX Bridge, all from one interface.</p>
+        <div class="feat-list">
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Product catalogue management</strong> — List and manage your full product set, with compliance pre-checks before distribution.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>MPX Bridge integration</strong> — Direct access to the MPX digital marketplace for intelligent buyer matching and online deal distribution.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Research distribution</strong> — Compliant distribution of research products to MUSI-qualified US and European institutional investors.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Tokenised asset support</strong> — Full environment to tokenise and distribute real-world asset offerings to qualified investors.</p></div>
+        </div>
+        <a class="btn-gold" href="#">Explore Distribution Tools</a>
+      </div>
+      <div class="tab-visual">
+        <div class="visual-panel">
+          <div class="vp-inner">
+            <div class="vp-title">Active Product Listings</div>
+            <div class="vp-row"><div class="vp-icon">📈</div><div class="vp-content"><h5>EM Equity Fund</h5><p>Listed · 23 investor views</p></div><div class="vp-status live">Live</div></div>
+            <div class="vp-row"><div class="vp-icon">🏛️</div><div class="vp-content"><h5>IG Credit Portfolio</h5><p>Distribution active · US + EU</p></div><div class="vp-status ok">Active</div></div>
+            <div class="vp-row"><div class="vp-icon">📋</div><div class="vp-content"><h5>Frontier Markets Research</h5><p>Distributed to 47 MUSIs</p></div><div class="vp-status ok">Sent</div></div>
+            <div class="vp-row"><div class="vp-icon">🔗</div><div class="vp-content"><h5>RWA Token Offering</h5><p>Tokenisation in progress</p></div><div class="vp-status active">Pending</div></div>
+            <div class="vp-row"><div class="vp-icon">🏗️</div><div class="vp-content"><h5>Infrastructure PP</h5><p>Section 4(a)(2) · 3 investors</p></div><div class="vp-status live">Open</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- REPORTING TAB -->
+    <div class="tab-panel" id="tab-reporting">
+      <div class="tab-text">
+        <h3>Complete Books, Records & Regulatory Reporting.</h3>
+        <p>Passport maintains the full books and records infrastructure required under the Securities Exchange Act and FINRA rules — with automated audit trails, three-year retention, and one-click compliance reports for regulators and management.</p>
+        <div class="feat-list">
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Automated audit trail</strong> — Every interaction, transaction, disclosure, and communication is timestamped and stored immutably.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>3-year retention</strong> — Books and records maintained in compliance with Exchange Act Rule 17a-4 requirements.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Management reporting</strong> — Exportable reports configured for CEO, Head of Product, and CCO — each with role-appropriate views.</p></div>
+          <div class="feat-item"><span class="feat-check">◆</span><p><strong>Regulator-ready exports</strong> — One-click generation of examination-ready documentation packages for FINRA and SEC inquiries.</p></div>
+        </div>
+        <a class="btn-gold" href="#">Explore Reporting</a>
+      </div>
+      <div class="tab-visual">
+        <div class="visual-panel">
+          <div class="vp-inner">
+            <div class="vp-title">Records & Reporting</div>
+            <div class="vp-row"><div class="vp-icon">📁</div><div class="vp-content"><h5>Audit Trail</h5><p>2,847 records this quarter</p></div><div class="vp-status ok">Complete</div></div>
+            <div class="vp-row"><div class="vp-icon">🗄️</div><div class="vp-content"><h5>Books & Records</h5><p>3-year rolling retention active</p></div><div class="vp-status ok">Compliant</div></div>
+            <div class="vp-row"><div class="vp-icon">📊</div><div class="vp-content"><h5>CEO Report</h5><p>Last generated: today</p></div><div class="vp-status live">Ready</div></div>
+            <div class="vp-row"><div class="vp-icon">🔍</div><div class="vp-content"><h5>CCO Dashboard</h5><p>No exceptions this period</p></div><div class="vp-status ok">Clear</div></div>
+            <div class="vp-row"><div class="vp-icon">📤</div><div class="vp-content"><h5>Exam Package</h5><p>FINRA-ready export available</p></div><div class="vp-status active">Export</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROLE DASHBOARDS -->
+<section class="roles-section">
+  <div class="container">
+    <div class="roles-header">
+      <span class="section-label">Role-Based Access</span>
+      <h2>Built for Every Stakeholder</h2>
+      <p>Passport delivers tailored dashboards and permissions for each role — so every user sees exactly what they need, nothing more.</p>
+    </div>
+    <div class="roles-grid">
+      <div class="role-card">
+        <div class="role-icon">👔</div>
+        <h3>CEO / Senior Management</h3>
+        <div class="role-subtitle">Strategic View</div>
+        <p>High-level business intelligence across all markets, clients, and revenue streams. The executive dashboard surfaces KPIs, growth trends, and market performance at a glance.</p>
+        <div class="role-features">
+          <div class="role-feat"><span class="bullet">◆</span>Revenue by market, product & client</div>
+          <div class="role-feat"><span class="bullet">◆</span>Network growth & pipeline metrics</div>
+          <div class="role-feat"><span class="bullet">◆</span>US & European market comparison</div>
+          <div class="role-feat"><span class="bullet">◆</span>Platform-wide compliance status</div>
+        </div>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">📦</div>
+        <h3>Head of Product</h3>
+        <div class="role-subtitle">Distribution View</div>
+        <p>Granular visibility into product performance, investor engagement, and distribution effectiveness. Manage listings, track buyer interest, and optimise your distribution strategy.</p>
+        <div class="role-features">
+          <div class="role-feat"><span class="bullet">◆</span>Product catalogue & listing management</div>
+          <div class="role-feat"><span class="bullet">◆</span>Investor engagement analytics</div>
+          <div class="role-feat"><span class="bullet">◆</span>MPX Bridge matching activity</div>
+          <div class="role-feat"><span class="bullet">◆</span>Research distribution tracking</div>
+        </div>
+      </div>
+      <div class="role-card">
+        <div class="role-icon">⚖️</div>
+        <h3>Chief Compliance Officer</h3>
+        <div class="role-subtitle">Compliance View</div>
+        <p>Complete oversight of all 15a-6 compliance obligations. Monitor investor qualification status, disclosure delivery, communication logs, and regulatory filing deadlines.</p>
+        <div class="role-features">
+          <div class="role-feat"><span class="bullet">◆</span>MUSI/USI qualification status</div>
+          <div class="role-feat"><span class="bullet">◆</span>Disclosure delivery confirmation</div>
+          <div class="role-feat"><span class="bullet">◆</span>Exception reports & alerts</div>
+          <div class="role-feat"><span class="bullet">◆</span>Regulator-ready export packages</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section">
+  <div class="container">
+    <div class="how-header">
+      <span class="section-label">Getting Started</span>
+      <h2>Operational in 1–3 Weeks</h2>
+      <p>From signing to live — MPS's onboarding process is the fastest in the market, powered by Passport's automated setup workflows.</p>
+    </div>
+    <div class="how-steps">
+      <div class="how-step">
+        <div class="how-num">1</div>
+        <h4>Chaperoning Agreement</h4>
+        <p>Execute the MPS chaperoning agreement digitally via Passport. Legal review and countersignature handled within 24–48 hours.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">2</div>
+        <h4>Platform Setup</h4>
+        <p>Your firm's profile, products, and associated persons are configured in Passport. Disclosures and compliance templates are automated.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">3</div>
+        <h4>Investor Qualification</h4>
+        <p>Your target US and European investors are verified as MUSIs or USIs. Records are stored and monitored continuously going forward.</p>
+      </div>
+      <div class="how-step">
+        <div class="how-num">4</div>
+        <h4>Go Live</h4>
+        <p>Full platform access activated. Begin distributing products, engaging investors, and tracking activity through your Passport dashboard.</p>
+      </div>
+    </div>
+    <div class="how-timeline">
+      <div class="how-timeline-badge">
+        <span>⚡ Typical onboarding timeline:</span>
+        <span><em>1–3 weeks</em> from agreement to live</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INTEGRATION -->
+<section class="integration-section">
+  <div class="container">
+    <div class="integration-inner">
+      <div class="integration-text">
+        <span class="section-label">Platform Infrastructure</span>
+        <h2>Built for Institutional Standards</h2>
+        <p>Passport is hosted on AWS and built to institutional-grade security and availability standards. The platform integrates with the broader MPX ecosystem — including MPX Bridge for digital distribution and Pi Capital for offline placement — giving clients a complete infrastructure for cross-border market access.</p>
+        <a class="btn-gold" href="#">Request Technical Overview</a>
+      </div>
+      <div class="integration-grid">
+        <div class="int-card"><div class="int-icon">☁️</div><div class="int-label">AWS Hosted</div><div class="int-sub">Institutional cloud infrastructure</div></div>
+        <div class="int-card"><div class="int-icon">🔒</div><div class="int-label">SOC 2 Aligned</div><div class="int-sub">Security & availability controls</div></div>
+        <div class="int-card"><div class="int-icon">🔗</div><div class="int-label">MPX Bridge</div><div class="int-sub">Digital distribution engine</div></div>
+        <div class="int-card"><div class="int-icon">🏦</div><div class="int-label">Pi Capital</div><div class="int-sub">Offline placement affiliate</div></div>
+        <div class="int-card"><div class="int-icon">📊</div><div class="int-label">FINRA Reporting</div><div class="int-sub">Automated regulatory filing</div></div>
+        <div class="int-card"><div class="int-icon">🌐</div><div class="int-label">Multi-Jurisdiction</div><div class="int-sub">US, EU & Canada (2026)</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPLIANCE CALLOUT -->
+<section class="compliance-section">
+  <div class="container">
+    <div class="compliance-inner">
+      <div class="compliance-text">
+        <span class="section-label" style="color:var(--gold)">Compliance by Design</span>
+        <h2>Regulation Built Into Every Workflow</h2>
+        <p>Passport doesn't add compliance on top of your business — it builds compliance into the platform's architecture. Every interaction, distribution, and communication is governed by automated controls that make regulatory violations structurally difficult.</p>
+        <div class="compliance-ctas">
+          <a class="btn-gold" href="#">Schedule a Demo</a>
+          <a class="btn-outline" href="#">Download Product Overview</a>
+        </div>
+      </div>
+      <div class="compliance-items">
+        <div class="comp-item">
+          <div class="comp-icon">🛂</div>
+          <div class="comp-text"><h5>Automated 15a-6 Controls</h5><p>Every client interaction routes through automated compliance checks — investor qualification, disclosure delivery, and communication logging happen without manual intervention.</p></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-icon">⚡</div>
+          <div class="comp-text"><h5>Real-Time Exception Alerting</h5><p>CCO dashboard surfaces compliance exceptions immediately — before they become regulatory issues. Configurable alert thresholds by risk level.</p></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-icon">🗄️</div>
+          <div class="comp-text"><h5>Immutable Audit Trail</h5><p>Every action in Passport is timestamped and stored in a tamper-proof audit log. Three-year rolling retention in line with Exchange Act requirements.</p></div>
+        </div>
+        <div class="comp-item">
+          <div class="comp-icon">📤</div>
+          <div class="comp-text"><h5>Regulator-Ready Reporting</h5><p>One-click generation of examination-ready documentation packages — reducing the burden of FINRA and SEC inquiries to minutes, not days.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>Ready to Access Passport?</h2>
+        <p>Existing MPS clients can log in directly. New clients can schedule a consultation to see the platform in action and start the 1–3 week onboarding process.</p>
+      </div>
+      <div class="cta-actions">
+        <div class="cta-login-card">
+          <p>Existing MPS client? Access your dashboard:</p>
+          <a href="https://portal.mpsecurities.com/user/landing" target="_blank">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+            Login to Passport
+          </a>
+        </div>
+        <div class="cta-demo">
+          <a class="btn-gold" href="#">Request a Demo</a>
+          <a class="btn-outline" href="#">Contact Sales</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.1rem;font-weight:800;color:var(--white)">Marco Polo Securities</div>
+        <div style="font-size:0.58rem;color:var(--gold);letter-spacing:0.12em;text-transform:uppercase">Regulated Arm of Marco Polo Exchange</div>
+        <p>FINRA/SEC/NFA-registered broker-dealer. The leading 15a-6 chaperoning platform. 1230 Avenue of the Americas, 16th Floor, New York, NY 10020.</p>
+        <div class="footer-reg"><span class="reg-badge">FINRA</span><span class="reg-badge">SEC</span><span class="reg-badge">NFA</span><span class="reg-badge">SIPC</span></div>
+      </div>
+      <div class="footer-col">
+        <h5>Services</h5>
+        <a href="#">15a-6 Chaperoning</a>
+        <a href="#">US Registered Rep</a>
+        <a href="#">Asset Manager Distribution</a>
+        <a href="#">MPX Passport</a>
+      </div>
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <a href="#">15a-6 Knowledge Hub</a>
+        <a href="#">Blog & News</a>
+        <a href="#">Regulatory FAQs</a>
+        <a href="https://mpxchange.com" target="_blank">MPX Platform</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#">About MPS</a>
+        <a href="#">Team</a>
+        <a href="#">Contact</a>
+        <a href="https://brokercheck.finra.org/firm/summary/46561" target="_blank" class="finra-link">FINRA BrokerCheck ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Marco Polo Securities Inc. All Rights Reserved. | <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+      <p>Securities products offered through Marco Polo Securities Inc., Member <a href="#" class="finra-link">FINRA</a>/SIPC.</p>
+    </div>
+  </div>
+</footer>
+<div class="compliance-banner">
+  <div class="container">
+    <p>Marco Polo Securities Inc. is a registered broker-dealer, Member FINRA/SIPC. This website is for informational purposes only and does not constitute an offer or solicitation to buy or sell any securities. MPX Passport is a proprietary platform of Marco Polo Exchange LLC, operated in conjunction with Marco Polo Securities Inc.</p>
+  </div>
+</div>
+
+<script>
+function showTab(id, btn) {
+  document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+  document.getElementById('tab-' + id).classList.add('active');
+  btn.classList.add('active');
+}
+function toggleMenu(){ document.getElementById('mobile-nav').classList.toggle('open'); }
+</script>
+</body>
+</html>

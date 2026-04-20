@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- SEO META -->
+<title>Registered Rep Hub | FINRA RR Compliance Hosting & Global Market Access | MPS</title>
+<meta name="description" content="Marco Polo Securities is the most fintech-powered FINRA broker-dealer platform for US Registered Representatives. Full domestic compliance hosting plus international deal flow, US and European market access — all in one ecosystem.">
+<meta name="keywords" content="FINRA registered representative platform, RR compliance hosting, broker-dealer for registered reps, fintech broker-dealer platform, independent RR platform, change broker-dealer, RR domestic compliance, international deal flow for RRs, FINRA RR services, best platform for registered representatives">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://www.mpsecurities.com/registered-rep-hub/">
+<meta property="og:title" content="Your License Deserves More | MPS Registered Rep Hub">
+<meta property="og:description" content="The only FINRA broker-dealer combining institutional-grade compliance technology, a proprietary digital marketplace, and a global network spanning 40+ countries — built for your practice.">
+<meta property="og:url" content="https://www.mpsecurities.com/registered-rep-hub/">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  "name": "Registered Rep Hub — Marco Polo Securities",
+  "url": "https://www.mpsecurities.com/registered-rep-hub/",
+  "description": "The most fintech-powered FINRA broker-dealer platform for US Registered Representatives — combining domestic compliance hosting, international market access, and a proprietary digital marketplace.",
+  "provider": {
+    "@type": "FinancialService",
+    "name": "Marco Polo Securities Inc.",
+    "url": "https://www.mpsecurities.com"
+  }
+}
+</script>
+
+<style>
+  :root {
+    --navy:       #0B1F3A;
+    --navy-mid:   #122848;
+    --navy-light: #1A3560;
+    --gold:       #C9A84C;
+    --gold-light: #E2C06B;
+    --gold-pale:  #F5EDD5;
+    --white:      #FFFFFF;
+    --off-white:  #F7F8FA;
+    --gray-100:   #EEF0F3;
+    --gray-400:   #8A93A2;
+    --gray-600:   #4A5568;
+    --text:       #1A202C;
+    --green:      #22C55E;
+    --blue:       #3B82F6;
+    --font:       'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    --radius:     6px;
+    --shadow-sm:  0 2px 8px rgba(11,31,58,0.08);
+    --shadow-md:  0 6px 24px rgba(11,31,58,0.14);
+    --shadow-lg:  0 16px 48px rgba(11,31,58,0.18);
+    --t:          0.22s ease;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html { scroll-behavior:smooth; }
+  body { font-family:var(--font); color:var(--text); background:var(--white); line-height:1.6; }
+  a { text-decoration:none; color:inherit; }
+  .container { max-width:1200px; margin:0 auto; padding:0 32px; }
+  .section-label { font-size:0.7rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); margin-bottom:12px; display:block; }
+  .btn-gold { display:inline-flex; align-items:center; gap:8px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.85rem; letter-spacing:0.04em; padding:11px 24px; border-radius:var(--radius); border:none; cursor:pointer; transition:background var(--t), transform var(--t); }
+  .btn-gold:hover { background:var(--gold-light); transform:translateY(-1px); }
+  .btn-outline { display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--white); font-weight:600; font-size:0.85rem; padding:10px 22px; border-radius:var(--radius); border:1.5px solid rgba(255,255,255,0.3); cursor:pointer; transition:border-color var(--t), background var(--t); }
+  .btn-outline:hover { border-color:var(--gold); background:rgba(201,168,76,0.08); }
+  .btn-outline-dark { display:inline-flex; align-items:center; gap:8px; background:transparent; color:var(--navy); font-weight:600; font-size:0.85rem; padding:10px 22px; border-radius:var(--radius); border:1.5px solid var(--gray-100); cursor:pointer; transition:border-color var(--t), color var(--t); }
+  .btn-outline-dark:hover { border-color:var(--gold); color:var(--gold); }
+
+  /* ── TOP BAR ── */
+  .topbar { background:var(--navy); border-bottom:1px solid rgba(201,168,76,0.2); padding:7px 0; font-size:0.75rem; color:rgba(255,255,255,0.55); }
+  .topbar .container { display:flex; justify-content:space-between; align-items:center; }
+  .topbar a { color:rgba(255,255,255,0.55); transition:color var(--t); }
+  .topbar a:hover { color:var(--gold); }
+  .reg-badges { display:flex; gap:8px; }
+  .reg-badge { border:1px solid rgba(201,168,76,0.3); border-radius:3px; padding:2px 7px; font-size:0.65rem; font-weight:700; letter-spacing:0.08em; color:var(--gold); opacity:0.8; }
+
+  /* ── NAV ── */
+  .nav { background:var(--navy-mid); border-bottom:1px solid rgba(255,255,255,0.06); position:sticky; top:0; z-index:100; box-shadow:0 2px 20px rgba(0,0,0,0.25); }
+  .nav .container { display:flex; align-items:center; justify-content:space-between; height:68px; }
+  .nav-logo .logo-main { font-size:1.2rem; font-weight:800; color:var(--white); }
+  .nav-logo .logo-sub { font-size:0.6rem; color:var(--gold); letter-spacing:0.12em; text-transform:uppercase; }
+  .nav-links { display:flex; align-items:center; gap:4px; }
+  .nav-links a { color:rgba(255,255,255,0.7); font-size:0.82rem; font-weight:500; padding:8px 14px; border-radius:4px; transition:color var(--t), background var(--t); }
+  .nav-links a:hover { color:var(--white); background:rgba(255,255,255,0.06); }
+  .nav-links a.active { color:var(--gold); }
+  .passport-btn { display:inline-flex; align-items:center; gap:7px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.78rem; letter-spacing:0.05em; padding:9px 18px; border-radius:var(--radius); border:none; cursor:pointer; transition:background var(--t); }
+  .passport-btn:hover { background:var(--gold-light); }
+
+  /* ── BREADCRUMB ── */
+  .breadcrumb { background:var(--off-white); border-bottom:1px solid var(--gray-100); padding:10px 0; }
+  .breadcrumb .container { display:flex; align-items:center; gap:6px; font-size:0.75rem; color:var(--gray-400); }
+  .breadcrumb a { color:var(--gray-400); transition:color var(--t); }
+  .breadcrumb a:hover { color:var(--gold); }
+  .breadcrumb .current { color:var(--navy); font-weight:600; }
+
+  /* ── HERO ── */
+  .hero {
+    background:linear-gradient(150deg, var(--navy) 0%, var(--navy-light) 60%, #1E4080 100%);
+    padding:88px 0 72px; position:relative; overflow:hidden;
+  }
+  .hero::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px); background-size:60px 60px; }
+  .hero::after { content:''; position:absolute; bottom:0; left:0; right:0; height:3px; background:linear-gradient(90deg,transparent,var(--gold),transparent); }
+  .hero .container { position:relative; }
+  .hero-inner { display:grid; grid-template-columns:1fr 420px; gap:64px; align-items:center; }
+  .hero-eyebrow { display:flex; align-items:center; gap:10px; margin-bottom:16px; }
+  .hero-eyebrow-line { width:28px; height:2px; background:var(--gold); }
+  .hero-eyebrow span { font-size:0.7rem; font-weight:700; letter-spacing:0.14em; text-transform:uppercase; color:var(--gold); }
+  .hero h1 { font-size:clamp(2rem, 4vw, 3.2rem); font-weight:800; color:var(--white); line-height:1.15; margin-bottom:18px; }
+  .hero h1 em { font-style:normal; color:var(--gold); }
+  .hero-sub { font-size:1.05rem; color:rgba(255,255,255,0.65); line-height:1.75; margin-bottom:12px; max-width:560px; }
+  .hero-sub-italic { font-size:0.95rem; color:rgba(255,255,255,0.5); font-style:italic; line-height:1.7; margin-bottom:32px; max-width:560px; }
+  .hero-ctas { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:36px; }
+  .hero-proof { display:flex; gap:24px; flex-wrap:wrap; }
+  .proof-item { display:flex; align-items:center; gap:7px; font-size:0.78rem; color:rgba(255,255,255,0.5); }
+  .proof-dot { color:var(--gold); }
+
+  /* Shield badge */
+  .shield-badge {
+    background:rgba(255,255,255,0.05); border:1px solid rgba(201,168,76,0.3);
+    border-radius:12px; padding:28px; text-align:center;
+  }
+  .shield-icon { font-size:2.8rem; margin-bottom:12px; }
+  .shield-num { font-size:2.4rem; font-weight:800; color:var(--white); line-height:1; }
+  .shield-label { font-size:0.78rem; color:rgba(255,255,255,0.55); margin-top:6px; line-height:1.5; }
+  .shield-divider { height:1px; background:rgba(255,255,255,0.08); margin:16px 0; }
+  .shield-stat { display:flex; justify-content:space-between; align-items:center; padding:7px 0; }
+  .shield-stat-label { font-size:0.72rem; color:rgba(255,255,255,0.4); }
+  .shield-stat-val { font-size:0.82rem; font-weight:700; color:var(--gold); }
+
+  /* ── MARKET OPPORTUNITY BAND ── */
+  .market-band { background:var(--navy); padding:32px 0; border-bottom:1px solid rgba(201,168,76,0.15); }
+  .market-band .container { display:grid; grid-template-columns:repeat(4,1fr); }
+  .mstat { text-align:center; padding:0 20px; }
+  .mstat + .mstat { border-left:1px solid rgba(255,255,255,0.08); }
+  .mstat-num { font-size:1.9rem; font-weight:800; color:var(--gold); line-height:1; }
+  .mstat-label { font-size:0.72rem; color:rgba(255,255,255,0.45); margin-top:3px; line-height:1.4; }
+
+  /* ── INDUSTRY IN MOTION ── */
+  .motion-section { padding:96px 0; background:var(--white); }
+  .motion-grid { display:grid; grid-template-columns:1fr 1fr; gap:80px; align-items:center; }
+  .motion-text h2 { font-size:2rem; font-weight:800; color:var(--navy); line-height:1.25; margin-bottom:16px; }
+  .motion-text p { color:var(--gray-600); font-size:0.97rem; line-height:1.8; margin-bottom:14px; }
+  .motion-text strong { color:var(--navy); }
+  .motion-callout {
+    background:linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%);
+    border-radius:10px; padding:24px 28px; margin-top:24px;
+    border-left:4px solid var(--gold);
+  }
+  .motion-callout p { color:rgba(255,255,255,0.75); font-size:0.9rem; line-height:1.7; margin:0; font-style:italic; }
+  .motion-callout strong { color:var(--white); }
+  .motion-visual { display:flex; flex-direction:column; gap:14px; }
+  .motion-stat-card {
+    background:var(--off-white); border:1px solid var(--gray-100);
+    border-radius:8px; padding:20px 22px;
+    display:flex; align-items:center; gap:18px;
+    transition:border-color var(--t), box-shadow var(--t);
+  }
+  .motion-stat-card:hover { border-color:rgba(201,168,76,0.3); box-shadow:var(--shadow-sm); }
+  .msc-num { font-size:2rem; font-weight:800; color:var(--gold); line-height:1; flex-shrink:0; min-width:80px; }
+  .msc-text h4 { font-size:0.88rem; font-weight:700; color:var(--navy); margin-bottom:3px; }
+  .msc-text p { font-size:0.75rem; color:var(--gray-600); line-height:1.45; margin:0; }
+  .msc-source { font-size:0.62rem; color:var(--gray-400); margin-top:6px; }
+
+  /* ── THREE ELEMENTS ── */
+  .ecosystem-section { padding:96px 0; background:var(--off-white); }
+  .ecosystem-header { text-align:center; margin-bottom:16px; }
+  .ecosystem-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .ecosystem-header p { color:var(--gray-600); max-width:560px; margin:0 auto; font-size:0.97rem; }
+  .ecosystem-subline { text-align:center; font-size:0.88rem; font-weight:700; color:var(--navy); margin-bottom:48px; font-style:italic; }
+  .ecosystem-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .eco-card {
+    background:var(--navy); border-radius:12px; padding:36px 30px;
+    border:1px solid rgba(201,168,76,0.15);
+    position:relative; overflow:hidden;
+    transition:border-color var(--t), transform var(--t), box-shadow var(--t);
+  }
+  .eco-card:hover { border-color:rgba(201,168,76,0.4); transform:translateY(-4px); box-shadow:var(--shadow-lg); }
+  .eco-card::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.03) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.03) 1px,transparent 1px); background-size:24px 24px; }
+  .eco-inner { position:relative; }
+  .eco-icon { font-size:2rem; margin-bottom:16px; }
+  .eco-product { font-size:1.1rem; font-weight:800; color:var(--white); letter-spacing:0.06em; text-transform:uppercase; margin-bottom:4px; }
+  .eco-tagline { font-size:0.75rem; color:var(--gold); font-style:italic; margin-bottom:18px; font-weight:500; }
+  .eco-features { display:flex; flex-direction:column; gap:10px; }
+  .eco-feat { display:flex; gap:9px; align-items:flex-start; }
+  .eco-feat .bullet { color:var(--gold); flex-shrink:0; font-size:0.8rem; margin-top:2px; }
+  .eco-feat p { font-size:0.8rem; color:rgba(255,255,255,0.6); line-height:1.5; margin:0; }
+  .eco-feat p strong { color:var(--white); }
+  .eco-badge {
+    display:inline-block; margin-top:20px;
+    font-size:0.62rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase;
+    background:rgba(201,168,76,0.12); color:var(--gold);
+    padding:4px 10px; border-radius:20px; border:1px solid rgba(201,168,76,0.25);
+  }
+  .eco-footer { text-align:center; margin-top:36px; font-size:0.95rem; font-weight:800; color:var(--navy); font-style:italic; }
+
+  /* ── ONLY PLATFORM ── */
+  .only-section { padding:80px 0; background:linear-gradient(150deg, var(--navy) 0%, var(--navy-light) 100%); position:relative; overflow:hidden; }
+  .only-section::before { content:''; position:absolute; inset:0; background-image:linear-gradient(rgba(201,168,76,0.04) 1px,transparent 1px),linear-gradient(90deg,rgba(201,168,76,0.04) 1px,transparent 1px); background-size:48px 48px; }
+  .only-inner { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; position:relative; }
+  .only-text h2 { font-size:2rem; font-weight:800; color:var(--white); line-height:1.25; margin-bottom:14px; }
+  .only-text p { color:rgba(255,255,255,0.65); font-size:0.95rem; line-height:1.8; margin-bottom:20px; }
+  .coverage-list { display:flex; flex-direction:column; gap:8px; margin-bottom:28px; }
+  .cov-item { display:flex; align-items:center; gap:10px; font-size:0.85rem; }
+  .cov-dot { width:8px; height:8px; border-radius:50%; flex-shrink:0; }
+  .cov-dot.live { background:var(--green); box-shadow:0 0 6px rgba(34,197,94,0.5); }
+  .cov-dot.dev { background:var(--gold); box-shadow:0 0 6px rgba(201,168,76,0.4); }
+  .cov-dot.plan { background:rgba(255,255,255,0.3); }
+  .cov-label { color:rgba(255,255,255,0.8); font-weight:600; }
+  .cov-status { color:rgba(255,255,255,0.35); font-size:0.72rem; }
+  .capital-badge {
+    background:rgba(255,255,255,0.06); border:1px solid rgba(201,168,76,0.25);
+    border-radius:10px; padding:20px 22px; text-align:center;
+  }
+  .capital-badge .num { font-size:2.6rem; font-weight:800; color:var(--gold); line-height:1; }
+  .capital-badge .label { font-size:0.75rem; color:rgba(255,255,255,0.5); margin-top:4px; line-height:1.4; }
+  .access-cards { display:grid; grid-template-columns:1fr; gap:12px; }
+  .ac-card { background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.08); border-radius:8px; padding:18px 20px; transition:border-color var(--t); }
+  .ac-card:hover { border-color:rgba(201,168,76,0.3); }
+  .ac-card h4 { font-size:0.88rem; font-weight:700; color:var(--white); margin-bottom:5px; }
+  .ac-card p { font-size:0.78rem; color:rgba(255,255,255,0.5); line-height:1.5; margin:0; }
+
+  /* ── COMPARISON TABLE ── */
+  .compare-section { padding:96px 0; background:var(--white); }
+  .compare-header { text-align:center; margin-bottom:52px; }
+  .compare-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .compare-header p { color:var(--gray-600); max-width:520px; margin:0 auto; font-size:0.97rem; }
+  .compare-table { width:100%; border-collapse:collapse; }
+  .compare-table th { padding:14px 20px; font-size:0.72rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; text-align:center; }
+  .compare-table th:first-child { text-align:left; }
+  .compare-table th.highlight { background:var(--navy); color:var(--gold); border-radius:8px 8px 0 0; }
+  .compare-table th.dim { color:var(--gray-400); }
+  .compare-table td { padding:13px 20px; border-bottom:1px solid var(--gray-100); font-size:0.83rem; text-align:center; color:var(--gray-600); }
+  .compare-table td:first-child { text-align:left; font-weight:600; color:var(--navy); }
+  .compare-table td.highlight { background:rgba(11,31,58,0.04); font-weight:700; color:var(--navy); }
+  .compare-table tr:hover td { background:var(--off-white); }
+  .compare-table tr:hover td.highlight { background:rgba(11,31,58,0.07); }
+  .yes { color:var(--green); font-size:1rem; }
+  .no { color:#EF4444; font-size:0.9rem; }
+  .partial { color:#EAB308; font-size:0.85rem; }
+  .compare-footer { text-align:center; margin-top:20px; font-size:0.8rem; color:var(--gray-400); font-style:italic; }
+
+  /* ── YOUR PRACTICE ── */
+  .practice-section { padding:96px 0; background:var(--off-white); }
+  .practice-header { text-align:center; margin-bottom:52px; }
+  .practice-header h2 { font-size:2rem; font-weight:800; color:var(--navy); margin-bottom:10px; }
+  .practice-header p { color:var(--gray-600); max-width:520px; margin:0 auto; font-size:0.97rem; }
+  .practice-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:24px; }
+  .prac-card { background:var(--white); border:1px solid var(--gray-100); border-radius:12px; padding:32px 28px; text-align:center; transition:border-color var(--t), box-shadow var(--t), transform var(--t); position:relative; overflow:hidden; }
+  .prac-card::before { content:''; position:absolute; top:0; left:0; right:0; height:3px; background:var(--gold); transform:scaleX(0); transform-origin:center; transition:transform var(--t); }
+  .prac-card:hover { border-color:rgba(201,168,76,0.3); box-shadow:var(--shadow-md); transform:translateY(-4px); }
+  .prac-card:hover::before { transform:scaleX(1); }
+  .prac-icon { font-size:2.2rem; margin-bottom:14px; }
+  .prac-card h3 { font-size:1rem; font-weight:800; color:var(--navy); margin-bottom:8px; line-height:1.3; }
+  .prac-card p { font-size:0.83rem; color:var(--gray-600); line-height:1.65; margin-bottom:16px; }
+  .prac-detail { font-size:0.78rem; color:var(--gray-600); line-height:1.55; text-align:left; }
+  .prac-detail li { margin-bottom:5px; padding-left:12px; position:relative; list-style:none; }
+  .prac-detail li::before { content:'◆'; position:absolute; left:0; font-size:0.5rem; color:var(--gold); top:4px; }
+
+  /* ── TRANSITION ── */
+  .transition-section { padding:80px 0; background:var(--white); }
+  .transition-inner { display:grid; grid-template-columns:1fr 1fr; gap:72px; align-items:center; }
+  .transition-text h2 { font-size:1.9rem; font-weight:800; color:var(--navy); line-height:1.25; margin-bottom:14px; }
+  .transition-text p { color:var(--gray-600); font-size:0.95rem; line-height:1.8; margin-bottom:20px; }
+  .revenue-items { display:flex; flex-direction:column; gap:10px; margin-bottom:28px; }
+  .rev-item { display:flex; gap:12px; align-items:flex-start; padding:14px 16px; background:var(--off-white); border:1px solid var(--gray-100); border-radius:8px; transition:border-color var(--t); }
+  .rev-item:hover { border-color:rgba(201,168,76,0.3); }
+  .rev-icon { font-size:1.2rem; flex-shrink:0; }
+  .rev-text h4 { font-size:0.88rem; font-weight:700; color:var(--navy); margin-bottom:2px; }
+  .rev-text p { font-size:0.78rem; color:var(--gray-600); margin:0; line-height:1.5; }
+  .transition-steps { display:flex; flex-direction:column; gap:0; position:relative; }
+  .transition-steps::before { content:''; position:absolute; left:19px; top:0; bottom:0; width:2px; background:var(--gray-100); }
+  .ts-step { display:flex; gap:18px; align-items:flex-start; padding-bottom:24px; position:relative; }
+  .ts-step:last-child { padding-bottom:0; }
+  .ts-num { width:38px; height:38px; border-radius:50%; background:var(--navy); color:var(--gold); font-weight:800; font-size:0.82rem; display:flex; align-items:center; justify-content:center; flex-shrink:0; position:relative; z-index:1; border:2px solid var(--white); box-shadow:0 0 0 2px var(--gray-100); }
+  .ts-content h4 { font-size:0.88rem; font-weight:700; color:var(--navy); margin-bottom:3px; }
+  .ts-content p { font-size:0.78rem; color:var(--gray-600); line-height:1.55; margin:0; }
+
+  /* ── FAQ ── */
+  .faq-section { padding:96px 0; background:var(--off-white); }
+  .faq-inner { display:grid; grid-template-columns:1fr 2fr; gap:64px; align-items:start; }
+  .faq-intro h2 { font-size:1.7rem; font-weight:800; color:var(--navy); line-height:1.3; margin-bottom:12px; }
+  .faq-intro p { font-size:0.88rem; color:var(--gray-600); line-height:1.7; margin-bottom:20px; }
+  .faq-contact { background:linear-gradient(135deg, var(--navy) 0%, var(--navy-light) 100%); border-radius:10px; padding:22px; }
+  .faq-contact h4 { font-size:0.85rem; font-weight:700; color:var(--white); margin-bottom:6px; }
+  .faq-contact p { font-size:0.78rem; color:rgba(255,255,255,0.55); line-height:1.5; margin-bottom:14px; }
+  .faq-contact a.email { display:block; font-size:0.82rem; color:var(--gold); font-weight:600; margin-bottom:12px; }
+  .faq-list { display:flex; flex-direction:column; gap:10px; }
+  .faq-item { border:1px solid var(--gray-100); border-radius:8px; overflow:hidden; transition:border-color var(--t); background:var(--white); }
+  .faq-item.open { border-color:var(--gold); }
+  .faq-q { display:flex; justify-content:space-between; align-items:center; padding:15px 20px; cursor:pointer; font-size:0.875rem; font-weight:600; color:var(--navy); transition:background var(--t); }
+  .faq-q:hover { background:var(--off-white); }
+  .faq-item.open .faq-q { background:var(--gold-pale); }
+  .faq-icon { font-size:1.1rem; color:var(--gold); transition:transform 0.2s; flex-shrink:0; }
+  .faq-item.open .faq-icon { transform:rotate(45deg); }
+  .faq-a { max-height:0; overflow:hidden; transition:max-height 0.35s ease; font-size:0.855rem; color:var(--gray-600); line-height:1.75; background:var(--white); }
+  .faq-item.open .faq-a { max-height:300px; padding:0 20px 16px; }
+
+  /* ── CTA BAND ── */
+  .cta-band { background:var(--navy); padding:80px 0; border-top:3px solid var(--gold); }
+  .cta-inner { display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:center; }
+  .cta-text h2 { font-size:2rem; font-weight:800; color:var(--white); margin-bottom:12px; line-height:1.25; }
+  .cta-text h2 em { font-style:normal; color:var(--gold); }
+  .cta-text p { color:rgba(255,255,255,0.6); font-size:1rem; line-height:1.7; }
+  .cta-form { background:rgba(255,255,255,0.05); border:1px solid rgba(201,168,76,0.25); border-radius:12px; padding:28px; }
+  .cta-form h3 { font-size:0.88rem; font-weight:700; color:var(--white); margin-bottom:18px; }
+  .cta-input { width:100%; padding:10px 14px; background:rgba(255,255,255,0.08); border:1.5px solid rgba(255,255,255,0.12); border-radius:var(--radius); color:var(--white); font-family:var(--font); font-size:0.85rem; margin-bottom:10px; outline:none; transition:border-color var(--t); }
+  .cta-input::placeholder { color:rgba(255,255,255,0.3); }
+  .cta-input:focus { border-color:var(--gold); }
+  .cta-select { width:100%; padding:10px 14px; background:rgba(255,255,255,0.08); border:1.5px solid rgba(255,255,255,0.12); border-radius:var(--radius); color:rgba(255,255,255,0.7); font-family:var(--font); font-size:0.85rem; margin-bottom:10px; outline:none; appearance:none; cursor:pointer; }
+  .cta-select option { background:var(--navy); color:var(--white); }
+  .cta-submit { width:100%; padding:12px; background:var(--gold); color:var(--navy); font-weight:700; font-size:0.88rem; border:none; border-radius:var(--radius); cursor:pointer; transition:background var(--t); margin-top:4px; }
+  .cta-submit:hover { background:var(--gold-light); }
+  .cta-note { font-size:0.68rem; color:rgba(255,255,255,0.25); text-align:center; margin-top:10px; line-height:1.5; }
+
+  /* ── FOOTER ── */
+  footer { background:#071628; padding:56px 0 28px; border-top:1px solid rgba(255,255,255,0.05); }
+  .footer-grid { display:grid; grid-template-columns:2fr 1fr 1fr 1fr; gap:48px; margin-bottom:40px; }
+  .footer-brand p { color:rgba(255,255,255,0.4); font-size:0.78rem; line-height:1.6; margin:14px 0; max-width:280px; }
+  .footer-reg { display:flex; gap:8px; flex-wrap:wrap; }
+  .footer-col h5 { font-size:0.68rem; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--gold); margin-bottom:14px; }
+  .footer-col a { display:block; color:rgba(255,255,255,0.4); font-size:0.78rem; margin-bottom:9px; transition:color var(--t); }
+  .footer-col a:hover { color:rgba(255,255,255,0.8); }
+  .footer-bottom { padding-top:20px; border-top:1px solid rgba(255,255,255,0.06); display:flex; justify-content:space-between; flex-wrap:wrap; gap:10px; }
+  .footer-bottom p { font-size:0.7rem; color:rgba(255,255,255,0.22); }
+  .finra-link { color:var(--gold) !important; font-weight:600; }
+  .compliance-banner { background:#050F1E; padding:12px 0; border-top:1px solid rgba(255,255,255,0.04); }
+  .compliance-banner p { font-size:0.67rem; color:rgba(255,255,255,0.2); text-align:center; line-height:1.6; }
+
+  /* ═══ RESPONSIVE ═══ */
+  @media (max-width:900px) {
+    .nav-links{display:none;}
+    .hamburger{display:flex;flex-direction:column;gap:5px;cursor:pointer;padding:8px;margin-left:auto;margin-right:12px;}
+    .hamburger span{display:block;width:22px;height:2px;background:rgba(255,255,255,0.75);border-radius:2px;}
+    .mobile-nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--navy-mid);padding:12px 0;z-index:200;box-shadow:0 8px 24px rgba(0,0,0,0.3);}
+    .mobile-nav.open{display:block;}
+    .mobile-nav a{display:block;color:rgba(255,255,255,0.75);font-size:0.9rem;padding:12px 24px;border-bottom:1px solid rgba(255,255,255,0.04);}
+    .mobile-nav a.active{color:var(--gold);}
+    .nav .container{position:relative;}
+    .hero-inner{grid-template-columns:1fr;}
+    .shield-badge{max-width:320px;}
+    .motion-grid{grid-template-columns:1fr;gap:48px;}
+    .ecosystem-grid{grid-template-columns:1fr;}
+    .only-inner{grid-template-columns:1fr;gap:48px;}
+    .compare-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;}
+    .practice-grid{grid-template-columns:1fr 1fr;}
+    .transition-inner{grid-template-columns:1fr;gap:48px;}
+    .faq-inner{grid-template-columns:1fr;gap:40px;}
+    .cta-inner{grid-template-columns:1fr;gap:40px;}
+    .footer-grid{grid-template-columns:1fr 1fr;gap:32px;}
+    .footer-grid>div:first-child{grid-column:1/-1;}
+  }
+  @media (max-width:640px) {
+    .container{padding:0 18px;}
+    .topbar{display:none;}
+    .hero{padding:64px 0 56px;}
+    .hero h1{font-size:1.9rem;}
+    .hero-sub{font-size:0.95rem;}
+    .hero-sub-italic{font-size:0.88rem;}
+    .hero-ctas{flex-direction:column;align-items:flex-start;}
+    .hero-proof{gap:12px;}
+    .market-band .container{grid-template-columns:1fr 1fr;gap:0;}
+    .mstat+.mstat+.mstat{border-left:none;}
+    .ecosystem-grid{grid-template-columns:1fr;}
+    .practice-grid{grid-template-columns:1fr;}
+    .capital-badge .num{font-size:2rem;}
+    .cta-form{padding:20px;}
+    .footer-grid{grid-template-columns:1fr;}
+    .footer-bottom{flex-direction:column;gap:6px;}
+    .passport-btn{font-size:0.72rem;padding:8px 14px;}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container">
+    <div style="display:flex;gap:20px;align-items:center">
+      <div class="reg-badges"><span class="reg-badge">FINRA</span><span class="reg-badge">SEC</span><span class="reg-badge">NFA</span></div>
+      <span>Member <a href="https://brokercheck.finra.org/firm/summary/46561" target="_blank">FINRA/SIPC</a></span>
+    </div>
+    <div style="display:flex;gap:20px;align-items:center">
+      <a href="tel:+13477456448">+1 347 745 6448</a>
+      <span>|</span>
+      <a href="mailto:joades@mpsecurities.com">joades@mpsecurities.com</a>
+      <span>|</span>
+      <a href="https://mpxchange.com" target="_blank">MPX Platform →</a>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">
+      <div class="logo-main">Marco Polo Securities</div>
+      <div class="logo-sub">Regulated Arm of Marco Polo Exchange</div>
+    </a>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">About MPS</a>
+      <a href="#">Services</a>
+      <a href="#">MPX Passport</a>
+      <a href="#" class="active">RR Hub</a>
+      <a href="#">15a-6 Hub</a>
+      <a href="#">Contact</a>
+    </div>
+    <a class="passport-btn" href="https://portal.mpsecurities.com/user/landing" target="_blank">
+      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0110 0v4"/></svg>
+      Passport Login
+    </a>
+  </div>
+</nav>
+
+<!-- BREADCRUMB -->
+<div class="breadcrumb">
+  <div class="container">
+    <a href="/">Home</a><span>›</span><span class="current">Registered Rep Hub</span>
+  </div>
+</div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-eyebrow"><div class="hero-eyebrow-line"></div><span>RR Knowledge Hub</span></div>
+        <h1>Your License<br><em>Deserves More.</em></h1>
+        <p class="hero-sub">The platforms you have seen offer compliance and basic support. Some offer technology. A few offer deal flow.</p>
+        <p class="hero-sub-italic">None of them offers what comes next.</p>
+        <div class="hero-ctas">
+          <a class="btn-gold" href="#cta">Have a Confidential Conversation</a>
+          <a class="btn-outline" href="#ecosystem">Explore the Platform</a>
+        </div>
+        <div class="hero-proof">
+          <div class="proof-item"><span class="proof-dot">◆</span>25 Years in US Markets</div>
+          <div class="proof-item"><span class="proof-dot">◆</span>FINRA / SEC / NFA Registered</div>
+          <div class="proof-item"><span class="proof-dot">◆</span>US & Europe Operational</div>
+          <div class="proof-item"><span class="proof-dot">◆</span>50+ Countries</div>
+        </div>
+      </div>
+      <div class="shield-badge">
+        <div class="shield-icon">🛡️</div>
+        <div class="shield-num">25 Years</div>
+        <div class="shield-label">Dedicated, licensed participant<br>in US securities markets</div>
+        <div class="shield-divider"></div>
+        <div class="shield-stat"><span class="shield-stat-label">FINRA Registered</span><span class="shield-stat-val">✓ Active</span></div>
+        <div class="shield-stat"><span class="shield-stat-label">SEC Registered</span><span class="shield-stat-val">✓ Active</span></div>
+        <div class="shield-stat"><span class="shield-stat-label">NFA Member</span><span class="shield-stat-val">✓ Active</span></div>
+        <div class="shield-stat"><span class="shield-stat-label">SIPC Member</span><span class="shield-stat-val">✓ Active</span></div>
+        <div class="shield-stat"><span class="shield-stat-label">Market Coverage</span><span class="shield-stat-val">US + Europe</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARKET BAND -->
+<div class="market-band">
+  <div class="container">
+    <div class="mstat"><div class="mstat-num">634,508</div><div class="mstat-label">FINRA-Registered Representatives</div></div>
+    <div class="mstat"><div class="mstat-num">80–100k+</div><div class="mstat-label">Annual Firm Transfers</div></div>
+    <div class="mstat"><div class="mstat-num">3,249</div><div class="mstat-label">BD Firms (−17% this decade)</div></div>
+    <div class="mstat"><div class="mstat-num">65%+</div><div class="mstat-label">Global Institutional Capital Accessible via MPS</div></div>
+  </div>
+</div>
+
+<!-- INDUSTRY IN MOTION -->
+<section class="motion-section">
+  <div class="container">
+    <div class="motion-grid">
+      <div class="motion-text">
+        <span class="section-label">An Industry in Motion</span>
+        <h2>Every Year, Tens of Thousands of RRs Ask the Same Question.</h2>
+        <p>Where do I go that gives me the best platform for my practice? Every year, tens of thousands of registered representatives change firms. Tens of thousands more enter the industry for the first time. The platforms they find offer basic compliance — sometimes with system support.</p>
+        <p><strong>Marco Polo has redesigned how you engage with the world of finance — from the bottom up</strong> — using the most advanced fintech infrastructure available to any FINRA broker-dealer, and providing the most comprehensive suite of services ever offered to registered representatives.</p>
+        <div class="motion-callout">
+          <p><strong>Marco Polo is the only platform in the US</strong> that combines institutional-grade compliance systems, a proprietary digital marketplace, and a global network spanning 50+ countries — all built to make your practice more productive, more connected, and more valuable.</p>
+        </div>
+      </div>
+      <div class="motion-visual">
+        <div class="motion-stat-card">
+          <div class="msc-num">634k</div>
+          <div class="msc-text">
+            <h4>FINRA-Registered Representatives</h4>
+            <p>All asking the same question: is there a better platform for my practice?</p>
+            <div class="msc-source">Source: FINRA Industry Snapshots 2020–2025</div>
+          </div>
+        </div>
+        <div class="motion-stat-card">
+          <div class="msc-num">80–100k</div>
+          <div class="msc-text">
+            <h4>Annual Firm Transfers</h4>
+            <p>Tens of thousands of RRs move their practice every year — most in search of better capability.</p>
+            <div class="msc-source">Source: FINRA Industry Snapshots 2020–2025</div>
+          </div>
+        </div>
+        <div class="motion-stat-card">
+          <div class="msc-num">−17%</div>
+          <div class="msc-text">
+            <h4>Fewer BD Firms This Decade</h4>
+            <p>3,249 firms remaining. Consolidation is accelerating — the platform you choose matters more than ever.</p>
+            <div class="msc-source">Source: FINRA Industry Snapshots 2020–2025</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- THREE ELEMENTS -->
+<section class="ecosystem-section" id="ecosystem">
+  <div class="container">
+    <div class="ecosystem-header">
+      <span class="section-label">Three Elements. One Ecosystem.</span>
+      <h2>The Leading Technology Stack for RRs.</h2>
+      <p>These aren't modules you buy separately. They are your platform.</p>
+    </div>
+    <p class="ecosystem-subline">All included. All connected. All running today.</p>
+    <div class="ecosystem-grid">
+
+      <!-- RONIN -->
+      <div class="eco-card">
+        <div class="eco-inner">
+          <div class="eco-icon">🚀</div>
+          <div class="eco-product">Ronin</div>
+          <div class="eco-tagline">Your Onboarding & Compliance Engine</div>
+          <div class="eco-features">
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>AI-native monitoring & supervision</strong> — Automated surveillance and exception flagging built into every workflow.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Simplified onboarding</strong> — Streamlined registration, documentation, and compliance setup that gets you operational fast.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Seamless MPS integration</strong> — Ronin sits at the core of the MPS compliance infrastructure, connecting directly to Passport and Bridge.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Supervisory framework</strong> — FINRA-compliant supervision procedures, books & records, and audit trail maintained automatically.</p></div>
+          </div>
+          <div class="eco-badge">Compliance Platform</div>
+        </div>
+      </div>
+
+      <!-- PASSPORT -->
+      <div class="eco-card">
+        <div class="eco-inner">
+          <div class="eco-icon">📊</div>
+          <div class="eco-product">Passport</div>
+          <div class="eco-tagline">Your Business Intelligence Engine</div>
+          <div class="eco-features">
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Track activity, revenue & pipeline</strong> — Real-time view of your entire domestic and international book in one dashboard.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Client penetration analytics</strong> — Understand your relationships, revenue composition, and growth opportunities at a glance.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Investor search, match & data enrichment</strong> — Identify, qualify, and engage institutional buyers across the US and European markets.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>All included</strong> — Every data and analytics capability is part of your platform, not a paid add-on.</p></div>
+          </div>
+          <div class="eco-badge">Business Intelligence</div>
+        </div>
+      </div>
+
+      <!-- BRIDGE -->
+      <div class="eco-card">
+        <div class="eco-inner">
+          <div class="eco-icon">🏪</div>
+          <div class="eco-product">Bridge</div>
+          <div class="eco-tagline">Your Digital Marketplace</div>
+          <div class="eco-features">
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Your own branded storefront, free of charge</strong> — Your deals, your clients, your brand — across the US and Europe.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Upload deals, control visibility</strong> — List products, set access permissions, and manage your distribution pipeline in real time.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Track engagement in real time</strong> — See exactly who is viewing your products, when, and how often.</p></div>
+            <div class="eco-feat"><span class="bullet">◆</span><p><strong>Access global deal flow</strong> — Source international products from 40+ countries through MPS's FFI network.</p></div>
+          </div>
+          <div class="eco-badge" style="background:rgba(201,168,76,0.2);color:var(--gold);border-color:rgba(201,168,76,0.4)">Launching Q2 2026</div>
+        </div>
+      </div>
+
+    </div>
+    <div class="eco-footer">Marco Polo makes you the proprietor of your own digital marketplace — supported by media solutions, engagement analytics, and the distribution reach of a global network.</div>
+  </div>
+</section>
+
+<!-- ONLY PLATFORM -->
+<section class="only-section">
+  <div class="container">
+    <div class="only-inner">
+      <div class="only-text">
+        <span class="section-label" style="color:var(--gold)">The Only RR Platform Spanning Both Sides of the Atlantic</span>
+        <h2>Domestic Hosting. Global Reach. One Platform.</h2>
+        <p>Marco Polo is the only platform that combines domestic RR hosting, chaperoning for Foreign Financial Institutions, and regulated access to both US and European markets using the same integrated systems.</p>
+        <p style="color:rgba(255,255,255,0.65);font-size:0.95rem;line-height:1.8;margin-bottom:20px">Under SEC Rule 15a-6, we serve as the regulatory gateway for broker-dealers, fund managers, placement agents, and M&A advisors from over 40 countries — and that global network is now part of your accessible universe.</p>
+        <div class="coverage-list">
+          <div class="cov-item"><div class="cov-dot live"></div><span class="cov-label">US & Europe</span><span class="cov-status">— Operational</span></div>
+          <div class="cov-item"><div class="cov-dot dev"></div><span class="cov-label">Canada & UK</span><span class="cov-status">— In Development</span></div>
+          <div class="cov-item"><div class="cov-dot plan"></div><span class="cov-label">Japan / Asia-Pacific / Latin America</span><span class="cov-status">— In Planning</span></div>
+        </div>
+        <div class="capital-badge">
+          <div class="num">65%+</div>
+          <div class="label">of Global Institutional Capital<br>accessible via MPS<br><span style="font-size:0.65rem;color:rgba(255,255,255,0.3)">(over US$100 trillion)</span></div>
+        </div>
+      </div>
+      <div class="access-cards">
+        <div class="ac-card">
+          <h4>🌍 International Product Access</h4>
+          <p>Equities, fixed income, funds, structured products & private placements from developed and emerging markets worldwide — sourced through MPS's network of 200+ foreign and domestic clients.</p>
+        </div>
+        <div class="ac-card">
+          <h4>🔄 Cross-Border Deal Flow</h4>
+          <p>Deals structured through our platform for US & European distribution become part of your accessible universe — products your clients cannot source anywhere else.</p>
+        </div>
+        <div class="ac-card">
+          <h4>🤝 Accessible Investor Relationships</h4>
+          <p>Institutional relationships built through Passport for our chaperoning clients become part of your broader ecosystem — a network that grows every time MPS onboards a new FFI client.</p>
+        </div>
+        <div class="ac-card">
+          <h4>📺 Media & Brand Solutions</h4>
+          <p>Through MPS's partnership with New to the Street, clients can access institutional media and PR solutions to enhance their brand presence across US markets.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMPARISON TABLE -->
+<section class="compare-section">
+  <div class="container">
+    <div class="compare-header">
+      <span class="section-label">Three Platform Types. One Clear Leader.</span>
+      <h2>How We Compare</h2>
+      <p>Nobody else brings all of these dimensions together. That's not a claim — it's a structural fact about the market.</p>
+    </div>
+    <div class="compare-table-wrap" style="overflow-x:auto;-webkit-overflow-scrolling:touch;">
+    <table class="compare-table" style="min-width:640px;">
+      <thead>
+        <tr>
+          <th></th>
+          <th class="highlight">Marco Polo Securities</th>
+          <th class="dim">Traditional BD-RR Platforms</th>
+          <th class="dim">Chaperoning Boutiques</th>
+          <th class="dim">Budget Providers</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Domestic RR Compliance Hosting</td>
+          <td class="highlight"><span class="yes">✓</span> Full FINRA-compliant</td>
+          <td><span class="yes">✓</span> Standard</td>
+          <td><span class="no">✗</span> Not offered</td>
+          <td><span class="partial">~</span> Minimal</td>
+        </tr>
+        <tr>
+          <td>AI-Native Compliance Technology</td>
+          <td class="highlight"><span class="yes">✓</span> Ronin platform</td>
+          <td><span class="partial">~</span> Basic systems</td>
+          <td><span class="no">✗</span></td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>Business Intelligence Dashboard</td>
+          <td class="highlight"><span class="yes">✓</span> Passport included</td>
+          <td><span class="partial">~</span> Limited</td>
+          <td><span class="partial">~</span> Basic</td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>15a-6 Chaperoning (FFI Access)</td>
+          <td class="highlight"><span class="yes">✓</span> Market leader</td>
+          <td><span class="no">✗</span> Not offered</td>
+          <td><span class="yes">✓</span> Specialist</td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>International Deal Flow</td>
+          <td class="highlight"><span class="yes">✓</span> 40+ countries</td>
+          <td><span class="no">✗</span> US only</td>
+          <td><span class="partial">~</span> Limited</td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>Branded Digital Marketplace</td>
+          <td class="highlight"><span class="yes">✓</span> Bridge (Q2 2026)</td>
+          <td><span class="no">✗</span></td>
+          <td><span class="no">✗</span></td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>US & European Market Access</td>
+          <td class="highlight"><span class="yes">✓</span> Both operational</td>
+          <td><span class="no">✗</span> US only</td>
+          <td><span class="partial">~</span> US primary</td>
+          <td><span class="no">✗</span></td>
+        </tr>
+        <tr>
+          <td>Revenue Stream Protection on Transfer</td>
+          <td class="highlight"><span class="yes">✓</span> Full transition support</td>
+          <td><span class="partial">~</span> Varies</td>
+          <td><span class="no">✗</span></td>
+          <td><span class="no">✗</span></td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <p class="compare-footer">Marco Polo is the only platform that brings all of these dimensions together. What makes this possible is the scale and diversity of Marco Polo's global operations.</p>
+  </div>
+</section>
+
+<!-- YOUR PRACTICE -->
+<section class="practice-section">
+  <div class="container">
+    <div class="practice-header">
+      <span class="section-label">Your Marketplace. Your Brand. Your Business.</span>
+      <h2>Whatever Your Starting Point, MPS Amplifies It.</h2>
+      <p>Three profiles. One platform that works for all of them.</p>
+    </div>
+    <div class="practice-grid">
+      <div class="prac-card">
+        <div class="prac-icon">🤝</div>
+        <h3>You Have Investors But Need Product?</h3>
+                      <p>Access global deal flow from 50+ countries through MPX Bridge. Source private deals and funds investing in equity, fixed income, money markets, and structured products from our FFI and domestic network.</p>
+        <ul class="prac-detail">
+          <li>Offer clients product they cannot source anywhere else</li>
+          <li>Pre-vetted, compliant deal flow through MPS regulatory umbrella</li>
+          <li>Developed, emerging, and frontier market coverage</li>
+        </ul>
+      </div>
+      <div class="prac-card">
+        <div class="prac-icon">🏪</div>
+        <h3>You Have Product But Need Investors?</h3>
+        <p>Use MPX Bridge as your branded storefront. Upload your deals, control who sees them, and reach institutional and qualified investors across the US and Europe on a single platform.</p>
+        <ul class="prac-detail">
+          <li>Your own branded shopfront, free of charge</li>
+          <li>Matching and data enrichment tools find the right buyers</li>
+          <li>Real-time engagement analytics on every listing</li>
+        </ul>
+      </div>
+      <div class="prac-card">
+        <div class="prac-icon">⚡</div>
+        <h3>You Have Both? Multiply Your Reach.</h3>
+        <p>Combine your existing practice with Marco Polo's infrastructure, distribution network, and media solutions. Collaborate on placing international deals and turn your relationships into a scalable, trackable, branded business.</p>
+        <ul class="prac-detail">
+          <li>Scale domestically and internationally from one platform</li>
+          <li>Media and PR solutions through New to the Street partnership</li>
+          <li>Full analytics on cross-border and domestic activity combined</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRANSITION -->
+<section class="transition-section">
+  <div class="container">
+    <div class="transition-inner">
+      <div class="transition-text">
+        <span class="section-label">Joining MPS</span>
+        <h2>This Is Not Just Another Place to Hang Your License.</h2>
+        <p>It is the platform that changes what your license can do. Your existing revenue streams are fully protected through our dedicated transition process. Joining Marco Polo <strong>adds capability — it does not create risk.</strong></p>
+        <p>Your trailing commissions, management fees, and tail payments transfer with you:</p>
+        <div class="revenue-items">
+          <div class="rev-item">
+            <div class="rev-icon">💰</div>
+            <div class="rev-text"><h4>Trailing Commissions</h4><p>Fully protected and transferred through our dedicated transition process.</p></div>
+          </div>
+          <div class="rev-item">
+            <div class="rev-icon">📈</div>
+            <div class="rev-text"><h4>Management Fees</h4><p>Existing fee structures preserved. No disruption to your ongoing revenue.</p></div>
+          </div>
+          <div class="rev-item">
+            <div class="rev-icon">🔄</div>
+            <div class="rev-text"><h4>Tail Payments</h4><p>All contractual tail payments honoured and managed through the transition.</p></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div style="margin-bottom:24px">
+          <span class="section-label">How the Transition Works</span>
+        </div>
+        <div class="transition-steps">
+          <div class="ts-step">
+            <div class="ts-num">1</div>
+            <div class="ts-content">
+              <h4>Confidential Conversation</h4>
+              <p>Speak directly with Jeremy Oades, Chief Solutions Officer. No obligation — just an honest conversation about whether MPS is the right fit for your practice.</p>
+            </div>
+          </div>
+          <div class="ts-step">
+            <div class="ts-num">2</div>
+            <div class="ts-content">
+              <h4>Practice Assessment</h4>
+              <p>We review your current book, revenue structure, and goals to confirm how MPS can add the most value — and map your revenue protections.</p>
+            </div>
+          </div>
+          <div class="ts-step">
+            <div class="ts-num">3</div>
+            <div class="ts-content">
+              <h4>Ronin Onboarding</h4>
+              <p>Streamlined FINRA registration and compliance setup through the Ronin platform. Our team manages the process end to end.</p>
+            </div>
+          </div>
+          <div class="ts-step">
+            <div class="ts-num">4</div>
+            <div class="ts-content">
+              <h4>Platform Access & Go Live</h4>
+              <p>Full access to Ronin, Passport, and Bridge. Your domestic and international practice running on the most capable RR platform in the market.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="faq-inner">
+      <div class="faq-intro">
+        <span class="section-label">RR FAQ</span>
+        <h2>Questions We Hear from RRs</h2>
+        <p>Honest answers to the questions registered representatives ask before making a move.</p>
+        <div class="faq-contact">
+          <h4>Talk to Jeremy Oades</h4>
+          <p>Chief Solutions Officer — dedicated to RR onboarding and practice development at MPS.</p>
+          <a class="email" href="mailto:joades@mpsecurities.com">joades@mpsecurities.com</a>
+          <a class="btn-gold" href="#cta" style="justify-content:center">Schedule a Confidential Call</a>
+        </div>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What makes MPS different from other FINRA broker-dealer platforms?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">MPS is the only FINRA broker-dealer that combines domestic RR compliance hosting with full 15a-6 chaperoning infrastructure and US and European market access — all powered by a single integrated fintech stack. Traditional BD-RR platforms offer compliance hosting but no international market access. Chaperoning boutiques offer 15a-6 services but no domestic RR hosting. MPS is the only platform that does both, making it structurally unique in the market.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>Are my existing revenue streams protected if I move to MPS?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Yes — unconditionally. Trailing commissions, management fees, and tail payments are fully protected through MPS's dedicated transition process. Our team manages the revenue transfer end to end so there is no disruption to your ongoing income. Joining Marco Polo adds capability — it does not create financial risk.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What is Ronin and how does it differ from other compliance platforms?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Ronin is MPS's AI-native onboarding and compliance platform. Unlike legacy compliance systems that require manual supervision processes, Ronin uses automated monitoring and surveillance frameworks to manage your FINRA compliance obligations in the background. It integrates directly with Passport and Bridge, creating a unified operational environment — not a patchwork of disconnected tools.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>How does access to international deal flow actually work for a US RR?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">Through MPS's 15a-6 chaperoning infrastructure, the firm's network of 200+ foreign and domestic clients — broker-dealers, fund managers, research providers, and trading platforms from 50+ countries — becomes part of your accessible product universe. You can source international equities, fixed income, funds, and private placements and offer them to your qualified US institutional clients, all under MPS's regulatory umbrella. The Passport platform surfaces these opportunities and the MPX Bridge marketplace (launching Q2 2026) enables digital distribution.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What does the onboarding process look like?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">The process begins with a confidential conversation with Jeremy Oades, MPS's Chief Solutions Officer. From there, MPS conducts a practice assessment and maps your revenue protections. Formal onboarding runs through the Ronin platform — streamlining FINRA registration, compliance setup, and system configuration. The entire process is managed by MPS's team, with a typical timeline of 1–3 weeks from agreement to full platform access.</div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-q" onclick="toggleFaq(this)"><span>What is the cost of the MPS platform for RRs?</span><span class="faq-icon">+</span></div>
+          <div class="faq-a">MPS's pricing is designed to genuinely undercut platforms offering a fraction of the value. The economies created by the scale and diversity of Marco Polo's global operations allow MPS to offer an extraordinary breadth of capability at a price point that makes the decision straightforward. Specific fee details are discussed during the confidential consultation with Jeremy Oades — contact joades@mpsecurities.com to begin the conversation.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-band" id="cta">
+  <div class="container">
+    <div class="cta-inner">
+      <div class="cta-text">
+        <h2>This is Not Just Another Place<br>to Hang <em>Your License.</em></h2>
+        <p>It is the platform that changes what your license can do. We welcome the chance to have a confidential conversation about how Marco Polo can work for your practice.</p>
+        <div style="margin-top:24px;display:flex;align-items:center;gap:12px">
+          <div style="width:44px;height:44px;border-radius:50%;background:rgba(201,168,76,0.15);display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0">👤</div>
+          <div>
+            <div style="font-weight:700;color:var(--white);font-size:0.9rem">Jeremy Oades</div>
+            <div style="font-size:0.75rem;color:rgba(255,255,255,0.5)">Chief Solutions Officer</div>
+            <a href="mailto:joades@mpsecurities.com" style="font-size:0.78rem;color:var(--gold);font-weight:600">joades@mpsecurities.com</a>
+          </div>
+        </div>
+      </div>
+      <div class="cta-form">
+        <h3>Request a Confidential Conversation</h3>
+        <input class="cta-input" type="text" placeholder="Your name">
+        <input class="cta-input" type="email" placeholder="Your email">
+        <input class="cta-input" type="text" placeholder="Current firm (optional)">
+        <select class="cta-select">
+          <option value="">I am primarily interested in...</option>
+          <option>Domestic RR compliance hosting</option>
+          <option>International product & deal flow access</option>
+          <option>Both — exploring the full platform</option>
+          <option>Transitioning my book to MPS</option>
+        </select>
+        <button class="cta-submit" onclick="submitCTA()">Request Confidential Call →</button>
+        <p class="cta-note">All conversations are strictly confidential. No obligation. Typically responded to within one business day.</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div style="font-size:1.1rem;font-weight:800;color:var(--white)">Marco Polo Securities</div>
+        <div style="font-size:0.58rem;color:var(--gold);letter-spacing:0.12em;text-transform:uppercase">Regulated Arm of Marco Polo Exchange</div>
+        <p>FINRA/SEC/NFA-registered broker-dealer. The most fintech-powered domestic compliance platform for US Registered Representatives. 1230 Avenue of the Americas, 16th Floor, New York, NY 10020.</p>
+        <div class="footer-reg"><span class="reg-badge">FINRA</span><span class="reg-badge">SEC</span><span class="reg-badge">NFA</span><span class="reg-badge">SIPC</span></div>
+      </div>
+      <div class="footer-col">
+        <h5>RR Services</h5>
+        <a href="#">Ronin Compliance Platform</a>
+        <a href="#">Passport Dashboard</a>
+        <a href="#">Bridge Marketplace</a>
+        <a href="#">International Deal Flow</a>
+        <a href="#">Practice Transition</a>
+      </div>
+      <div class="footer-col">
+        <h5>Resources</h5>
+        <a href="#">RR Hub</a>
+        <a href="#">15a-6 Knowledge Hub</a>
+        <a href="#">Blog & News</a>
+        <a href="https://mpxchange.com" target="_blank">MPX Platform</a>
+      </div>
+      <div class="footer-col">
+        <h5>Contact</h5>
+        <a href="mailto:joades@mpsecurities.com">joades@mpsecurities.com</a>
+        <a href="#">About MPS</a>
+        <a href="#">Schedule a Call</a>
+        <a href="https://brokercheck.finra.org/firm/summary/46561" target="_blank" class="finra-link">FINRA BrokerCheck ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Marco Polo Securities Inc. All Rights Reserved. | <a href="#">Terms & Conditions</a> | <a href="#">Privacy Policy</a></p>
+      <p>Securities products offered through Marco Polo Securities Inc., Member <a href="#" class="finra-link">FINRA</a>/SIPC.</p>
+    </div>
+  </div>
+</footer>
+<div class="compliance-banner">
+  <div class="container">
+    <p>Marco Polo Securities Inc. is a registered broker-dealer, Member FINRA/SIPC. This website is for informational purposes only and does not constitute an offer or solicitation. Past performance is not indicative of future results. MPX Bridge branded storefront launching Q2 2026. Statistics sourced from FINRA Industry Snapshots 2020–2025.</p>
+  </div>
+</div>
+
+<script>
+function toggleFaq(el) {
+  const item = el.closest('.faq-item');
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+function submitCTA() {
+  const btn = document.querySelector('.cta-submit');
+  btn.textContent = '✓ Request Received — We\'ll be in touch shortly';
+  btn.style.background = 'var(--green)';
+  btn.style.color = 'var(--white)';
+}
+function toggleMenu(){ document.getElementById('mobile-nav').classList.toggle('open'); }
+</script>
+</body>
+</html>
